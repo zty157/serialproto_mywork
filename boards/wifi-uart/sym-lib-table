@@ -1,0 +1,5 @@
+(sym_lib_table
+  (lib (name "wifi-uart")(type "KiCad")(uri "${KIPRJMOD}/libs/wifi-uart.kicad_sym")(options "")(descr ""))
+  (lib (name "wifi-uart-power")(type "KiCad")(uri "${KIPRJMOD}/libs/wifi-uart-power.kicad_sym")(options "")(descr ""))
+  (lib (name "power")(type "KiCad")(uri "${KIPRJMOD}/libs/wifi-uart-power.kicad_sym")(options "")(descr "power symbols"))
+)

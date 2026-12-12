@@ -1,0 +1,16 @@
+# KiCad 自动备份、个人窗口状态、自动保存和锁文件
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*~
+~*.lck
+
+# .backplane 的生成物：构建输出、缓存、快照、内部历史库（scripts 和设计文档保留）
+.backplane/build/
+.backplane/backup/
+.backplane/scratch/
+.backplane/history.git/
+
+# Python 缓存
+__pycache__/

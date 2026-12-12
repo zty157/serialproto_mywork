@@ -1,0 +1,411 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e021d707-3854-4c38-b4c9-2ab941203894")
+	(paper "A2")
+	(title_block
+		(title "proto")
+	)
+(lib_symbols
+  (symbol "wifi-uart-common:R_Small" (pin_names (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R" (id 0) (at 1.27 0 0) (effects (font (size 1.27 1.27))))
+      (property "Value" "R" (id 0) (at -1.27 0 0) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (symbol "R_Small_0_1"
+        (rectangle (start -0.762 1.524) (end 0.762 -1.524)
+          (stroke (width 0.254) (type default)) (fill (type none))
+        )
+      )
+      (symbol "R_Small_1_1"
+      (pin passive line (at 0 2.54 270) (length 1.016)
+        (name "~" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line (at 0 -2.54 90) (length 1.016)
+        (name "~" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      )
+  )
+  (symbol "power:GND" (power) (pin_names (offset 0) hide)
+      (in_bom no)
+      (on_board no)
+      (property "Reference" "#PWR" (id 0) (at 0 -3.81 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Value" "GND" (id 0) (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline (pts (xy 0 0) (xy 0 -1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+        (polyline (pts (xy -1.27 -1.27) (xy 1.27 -1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+        (polyline (pts (xy -0.762 -1.905) (xy 0.762 -1.905))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+        (polyline (pts (xy -0.254 -2.54) (xy 0.254 -2.54))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+      )
+      (symbol "GND_1_1"
+      (pin power_in line (at 0 0 270) (length 0)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      )
+  )
+  (symbol "power:+3V3" (power) (pin_names (offset 0) hide)
+      (in_bom no)
+      (on_board no)
+      (property "Reference" "#PWR" (id 0) (at 0 3.81 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Value" "+3V3" (id 0) (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (symbol "+3V3_0_1"
+        (polyline (pts (xy 0 0) (xy 0 1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+        (polyline (pts (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27) (xy -0.762 1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+      )
+      (symbol "+3V3_1_1"
+      (pin power_in line (at 0 0 90) (length 0)
+        (name "+3V3" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      )
+  )
+  (symbol "power:PWR_FLAG" (power) (pin_names (offset 0) hide)
+      (in_bom no)
+      (on_board no)
+      (property "Reference" "#FLG" (id 0) (at 0 3.81 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Value" "PWR_FLAG" (id 0) (at 0 -1.27 0) (effects (font (size 1.27 1.27))))
+      (property "Footprint" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (property "Datasheet" "" (id 0) (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+      (symbol "PWR_FLAG_0_1"
+        (polyline (pts (xy 0 0) (xy 0 1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+        (polyline (pts (xy -1.016 1.27) (xy 0 2.54) (xy 1.016 1.27) (xy -1.016 1.27))
+          (stroke (width 0.2032) (type default)) (fill (type none))
+        )
+      )
+      (symbol "PWR_FLAG_1_1"
+      (pin power_out line (at 0 0 90) (length 0)
+        (name "pwr" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      )
+  )
+)
+	(symbol
+		(lib_id "wifi-uart-common:R_Small")
+		(at 50 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e46d167-e89f-49a9-8378-96f3e4708e74")
+		(property "Reference" "R1"
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "wifi-uart:R0603"
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no) (hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no) (hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no) (hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25804"
+			(at 50 50 0)
+			(show_name no)
+			(do_not_autoplace no) (hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09ad69bb-bea4-4def-9aed-abb754540090")
+		)
+		(pin "2"
+			(uuid "3f598909-3f57-4b6e-83d9-61a42df19e97")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 50 44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "406df8b7-2cb0-44e5-bab4-43a30e58cfa8")
+		(property "Reference" "#PWR001"
+			(at 50 44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 50 44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bff97547-e2e4-47b3-b121-ed88742ffef7")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "#PWR001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50 56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "446e0e39-e888-465a-933f-1523f99041bb")
+		(property "Reference" "#PWR002"
+			(at 50 56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50 56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ccc9669-d1ec-403e-a200-d6574533e9ba")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 50 47.46) (xy 50 44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6020a520-76e0-4a7e-88ef-fa822f0fbacb")
+	)
+	(wire
+		(pts
+			(xy 50 52.54) (xy 50 56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94549479-0f18-4f38-b39d-eada92519881")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 60 44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "614804b6-6270-44c5-8c68-e5846a702109")
+		(property "Reference" "#FLG001"
+			(at 60 44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 60 44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c762e0a1-24a3-40bf-901b-6fadeec4800d")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "#FLG001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 60 56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e50f46fb-5947-42f5-8b5b-fbe4eefb9da0")
+		(property "Reference" "#FLG002"
+			(at 60 56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 60 56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3808a276-ef0d-4645-bad6-4a893d2abbe7")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "#FLG002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60 44) (xy 50 44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0563e84f-c214-4c64-aaa2-c3af9b2b4ad3")
+	)
+	(wire
+		(pts
+			(xy 60 56) (xy 50 56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02b4c149-87b2-4940-90f1-793aeafc483d")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

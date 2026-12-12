@@ -1,0 +1,9440 @@
+(export
+	(version "E")
+	(design
+		(source "E:\\PCB\\ESP32C5-uart\\boards\\wifi-uart\\wifi-uart.kicad_sch")
+		(date "2026-12-06T23:50:42")
+		(tool "Eeschema 10.99.0-unknown-bp.10")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "ESP32-C5 WiFi-UART Bridge (Watch)")
+				(company)
+				(rev "I")
+				(date "2026-12-06")
+				(source "wifi-uart.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "BT1")
+			(value "BAT 3.7V")
+			(footprint "wifi-uart:BatteryPads_SolderWire-0.25sqmm_1x02_P4.2mm_D0.85mm")
+			(fields
+				(field
+					(name "Footprint") "wifi-uart:BatteryPads_SolderWire-0.25sqmm_1x02_P4.2mm_D0.85mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Battery_Cell")
+				(description "Single-cell battery")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "46893980-564c-47b6-928f-8a4a8e148d05")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "22uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A226MO7JZNC")
+				(field
+					(name "LCSC Part") "C2762594")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A226MO7JZNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2762594")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fd89b991-f1e6-4249-a0ce-863edd67ef3a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "22uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A226MO7JZNC")
+				(field
+					(name "LCSC Part") "C2762594")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A226MO7JZNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2762594")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f83077b1-988f-42a1-b2ba-3aeef569e9f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "47d1b3a2-3183-4934-8a4a-4825f8e403e1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ef3a1da3-bb18-42cb-95c8-431d93a66e32")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "1uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10B105KA8NNNC")
+				(field
+					(name "LCSC Part") "C29936")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B105KA8NNNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C29936")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ea3a653f-c9ae-46ba-ad70-c20bc970d6d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3cc7cc8f-9f8f-422f-a2ca-8fb57a244ca7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "1uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10B105KA8NNNC")
+				(field
+					(name "LCSC Part") "C29936")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B105KA8NNNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C29936")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8c697c3c-fd06-4fd7-9553-e8df939b4cc1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "10uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106MA8NRNC")
+				(field
+					(name "LCSC Part") "C96446")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106MA8NRNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C96446")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c0f09e61-12ca-44c8-9ff9-d97a199b3105")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fb588665-253c-4d99-9759-df77074fa6b2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "10uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106MA8NRNC")
+				(field
+					(name "LCSC Part") "C96446")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106MA8NRNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C96446")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f6b350f4-31b4-4bb5-8420-6b6e87df621e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e31eab66-d68d-4c7c-bc75-d4485df12948")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "10uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106MA8NRNC")
+				(field
+					(name "LCSC Part") "C96446")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106MA8NRNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C96446")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f908316b-32d8-428a-80ce-8e081f3a74ac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3cffd97b-70ad-4100-9905-a46693d19d78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "22uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A226MO7JZNC")
+				(field
+					(name "LCSC Part") "C2762594")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A226MO7JZNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2762594")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e0020ebb-9d5e-4e5e-88e4-1a353ab42cae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1edd5363-c6a1-4940-9ebc-7931f9067bb4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "22uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A226MO7JZNC")
+				(field
+					(name "LCSC Part") "C2762594")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A226MO7JZNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2762594")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d65ec21e-2790-4832-89f6-d170e93889ae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "878fa546-91a4-4457-a085-6b5a7905e3a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "1uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10B105KA8NNNC")
+				(field
+					(name "LCSC Part") "C29936")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10B105KA8NNNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C29936")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "59bcb4b3-4d78-435c-bec0-09f8d5a6edf6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "89c46c2e-026a-406d-8d6b-f36a7a402c7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9b032f24-56a8-4283-92aa-ffd3bfff7679")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C25")
+			(value "100nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603KRX7R9BB104")
+				(field
+					(name "LCSC Part") "C14663")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603KRX7R9BB104")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14663")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5d7de6b1-44ee-4898-af49-1572a9207c8c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "10uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106MA8NRNC")
+				(field
+					(name "LCSC Part") "C96446")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106MA8NRNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C96446")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "70967200-6f25-400f-a80c-86347b1a9a8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C27")
+			(value "1nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603JRNPO9BN102")
+				(field
+					(name "LCSC Part") "C106246")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603JRNPO9BN102")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C106246")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1e02a9d2-af2f-45f9-b124-d5d32f05d8b6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C28")
+			(value "1nF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CC0603JRNPO9BN102")
+				(field
+					(name "LCSC Part") "C106246")
+				(field
+					(name "Manufacturer") "YAGEO")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CC0603JRNPO9BN102")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C106246")
+			)
+			(property
+				(name "Manufacturer")
+				(value "YAGEO")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8bee70ee-2ea8-48c6-9c98-88b05950c2be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "10uF")
+			(footprint "wifi-uart:C_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "CL10A106MA8NRNC")
+				(field
+					(name "LCSC Part") "C96446")
+				(field
+					(name "Manufacturer") "SAMSUNG")
+				(field
+					(name "Footprint") "wifi-uart:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "C_Small")
+				(description "Unpolarized capacitor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CL10A106MA8NRNC")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C96446")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SAMSUNG")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f63a67b6-032d-4fe5-a778-a7329c450625")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SS24")
+			(footprint "wifi-uart:D_SMA")
+			(fields
+				(field
+					(name "MPN") "SS24")
+				(field
+					(name "LCSC Part") "C7420362")
+				(field
+					(name "Manufacturer") "R+O")
+				(field
+					(name "Footprint") "wifi-uart:D_SMA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "SS24")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7420362")
+			)
+			(property
+				(name "Manufacturer")
+				(value "R+O")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eef85f0a-b874-417d-be86-6c01d5182378")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SS24")
+			(footprint "wifi-uart:D_SMA")
+			(fields
+				(field
+					(name "MPN") "SS24")
+				(field
+					(name "LCSC Part") "C7420362")
+				(field
+					(name "Manufacturer") "R+O")
+				(field
+					(name "Footprint") "wifi-uart:D_SMA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "SS24")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7420362")
+			)
+			(property
+				(name "Manufacturer")
+				(value "R+O")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "11144bad-6eaa-43bb-99a3-8d7635ae7c24")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "SS24L")
+			(footprint "wifi-uart:D_SOD-123F")
+			(fields
+				(field
+					(name "MPN") "SS24L")
+				(field
+					(name "LCSC Part") "C2827931")
+				(field
+					(name "Manufacturer") "Hottech")
+				(field
+					(name "Footprint") "wifi-uart:D_SOD-123F")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "D_Schottky")
+				(description "Schottky diode")
+			)
+			(property
+				(name "MPN")
+				(value "SS24L")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2827931")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hottech")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9608a88a-8478-4e27-847e-eb302b47b84c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "RED")
+			(footprint "wifi-uart:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "19-213/R6C-AP1Q2B/5T")
+				(field
+					(name "LCSC Part") "C2984264")
+				(field
+					(name "Manufacturer") "EVERLIGHT")
+				(field
+					(name "Footprint") "wifi-uart:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "19-213/R6C-AP1Q2B/5T")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2984264")
+			)
+			(property
+				(name "Manufacturer")
+				(value "EVERLIGHT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "714747df-1c44-4b63-99e7-2cfb5103f4d4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "RED")
+			(footprint "wifi-uart:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "19-213/R6C-AP1Q2B/5T")
+				(field
+					(name "LCSC Part") "C2984264")
+				(field
+					(name "Manufacturer") "EVERLIGHT")
+				(field
+					(name "Footprint") "wifi-uart:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "19-213/R6C-AP1Q2B/5T")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2984264")
+			)
+			(property
+				(name "Manufacturer")
+				(value "EVERLIGHT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "356413be-c8ad-403c-a516-f9d42089bb75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "RED")
+			(footprint "wifi-uart:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "19-213/R6C-AP1Q2B/5T")
+				(field
+					(name "LCSC Part") "C2984264")
+				(field
+					(name "Manufacturer") "EVERLIGHT")
+				(field
+					(name "Footprint") "wifi-uart:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "19-213/R6C-AP1Q2B/5T")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2984264")
+			)
+			(property
+				(name "Manufacturer")
+				(value "EVERLIGHT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bec782d6-1dcd-414c-8a7c-0370ebd86253")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "RED")
+			(footprint "wifi-uart:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "19-213/R6C-AP1Q2B/5T")
+				(field
+					(name "LCSC Part") "C2984264")
+				(field
+					(name "Manufacturer") "EVERLIGHT")
+				(field
+					(name "Footprint") "wifi-uart:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "MPN")
+				(value "19-213/R6C-AP1Q2B/5T")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2984264")
+			)
+			(property
+				(name "Manufacturer")
+				(value "EVERLIGHT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a161568e-d10e-4160-b907-566464c18ca0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "BAT54SDW")
+			(footprint "wifi-uart:SOT-363_SC-70-6")
+			(fields
+				(field
+					(name "MPN") "BAT54SDW")
+				(field
+					(name "LCSC Part") "C77323")
+				(field
+					(name "Manufacturer") "Jiangsu Changjing")
+				(field
+					(name "Footprint") "wifi-uart:SOT-363_SC-70-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "BAT54SDW")
+				(description "Schottky diode array 2 pair Com A, SOT-363")
+			)
+			(property
+				(name "MPN")
+				(value "BAT54SDW")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C77323")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Jiangsu Changjing")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1b778b0a-cbc9-4431-afac-d3f0b5d15c78" "1b778b0a-cbc9-4431-afac-d3f0b5d15c79"
+				"1b778b0a-cbc9-4431-afac-d3f0b5d15c7a" "1b778b0a-cbc9-4431-afac-d3f0b5d15c77"
+			)
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+				(unit
+					(name "B")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+				(unit
+					(name "C")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+				(unit
+					(name "D")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "1.1A")
+			(footprint "wifi-uart:Fuse_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "BSMD0603C-1100T")
+				(field
+					(name "LCSC Part") "C41380227")
+				(field
+					(name "Manufacturer") "BHFUSE")
+				(field
+					(name "Footprint") "wifi-uart:Fuse_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Fuse")
+				(description "Fuse")
+			)
+			(property
+				(name "MPN")
+				(value "BSMD0603C-1100T")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C41380227")
+			)
+			(property
+				(name "Manufacturer")
+				(value "BHFUSE")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0492c93c-bafa-416e-81e2-edc982205225")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB-C 16P")
+			(footprint "wifi-uart:USB-C-SMD_KH-TYPE-C-16P")
+			(fields
+				(field
+					(name "MPN") "KH-TYPE-C-16P")
+				(field
+					(name "LCSC Part") "C709357")
+				(field
+					(name "Manufacturer") "kinghelm")
+				(field
+					(name "Footprint") "wifi-uart:USB-C-SMD_KH-TYPE-C-16P")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "USB_C_16P")
+				(description "USB 2.0 Type-C receptacle: 16 contacts + 4 shell pads")
+			)
+			(property
+				(name "MPN")
+				(value "KH-TYPE-C-16P")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C709357")
+			)
+			(property
+				(name "Manufacturer")
+				(value "kinghelm")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "96df8404-bcc1-4a3a-a3f6-5f9f4cce520f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "B5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "LCD OK-14F024-04")
+			(footprint "wifi-uart:CONN-SMD_24P-P0.40_OK-14F024-04")
+			(fields
+				(field
+					(name "MPN") "HTT-BM0924-0408-G01")
+				(field
+					(name "LCSC Part") "C9900026750")
+				(field
+					(name "Footprint") "wifi-uart:CONN-SMD_24P-P0.40_OK-14F024-04")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "LCD_FPC_24P")
+				(description "LCD flex connector OK-14F024-04: 1+14..16+21+24 GND, 2..12 touch electrodes, 13 LEDK, 17 MOSI, 18 RESET, 19 DC, 20 SCLK, 22+23 VCC, 25..28 shell")
+			)
+			(property
+				(name "MPN")
+				(value "HTT-BM0924-0408-G01")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C9900026750")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7a5bf980-b73b-457c-8c1b-02af9f2432d1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "TF-123")
+			(footprint "wifi-uart:TF-SMD_TF-123-ARP9H15")
+			(fields
+				(field
+					(name "MPN") "TF-123-ARP9H17")
+				(field
+					(name "LCSC Part") "C2982548")
+				(field
+					(name "Manufacturer") "XUNPU")
+				(field
+					(name "Footprint") "wifi-uart:TF-SMD_TF-123-ARP9H15")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "MicroSD_TF")
+				(description "microSD push-pull card socket (XUNPU TF-123), used in SPI mode")
+			)
+			(property
+				(name "MPN")
+				(value "TF-123-ARP9H17")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2982548")
+			)
+			(property
+				(name "Manufacturer")
+				(value "XUNPU")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d5a9b165-5287-4d20-b3c9-a7e22ebaf03b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "UART / 3V3")
+			(footprint "wifi-uart:CONN-SMD_4P-P2.00_PH2.0-4PWT")
+			(fields
+				(field
+					(name "MPN") "PH2.0-4PWT")
+				(field
+					(name "LCSC Part") "C52037424")
+				(field
+					(name "Manufacturer") "XUNPU")
+				(field
+					(name "Footprint") "wifi-uart:CONN-SMD_4P-P2.00_PH2.0-4PWT")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "PH2.0-4P")
+				(description "2.0 mm 4-pin header: 1 3V3_EXT, 2 GND, 3 TX, 4 RX, 5+6 shell")
+			)
+			(property
+				(name "MPN")
+				(value "PH2.0-4PWT")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C52037424")
+			)
+			(property
+				(name "Manufacturer")
+				(value "XUNPU")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a6c4a728-2bec-4384-a34d-ee0c68cd4a13")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "4.7uH")
+			(footprint "wifi-uart:IND-SMD_L4.5-W4.0")
+			(fields
+				(field
+					(name "MPN") "CY43-4.7UH")
+				(field
+					(name "LCSC Part") "C2879693")
+				(field
+					(name "Footprint") "wifi-uart:IND-SMD_L4.5-W4.0")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "L_Small")
+				(description "Inductor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "CY43-4.7UH")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2879693")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8799a4f1-b4d0-43af-934c-028de9ffb7e9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q1")
+			(value "AO3400A")
+			(footprint "wifi-uart:SOT-23")
+			(fields
+				(field
+					(name "MPN") "AO3400A")
+				(field
+					(name "LCSC Part") "C347475")
+				(field
+					(name "Manufacturer") "UMW")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Q_NMOS_GSD")
+				(description "N-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "AO3400A")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C347475")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UMW")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "54b15cce-b36a-48d1-9b37-5ddfd7ebf405")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "SI2305")
+			(footprint "wifi-uart:SOT-23")
+			(fields
+				(field
+					(name "MPN") "SI2305")
+				(field
+					(name "LCSC Part") "C181088")
+				(field
+					(name "Manufacturer") "HKT")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Q_PMOS_GSD")
+				(description "P-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "SI2305")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C181088")
+			)
+			(property
+				(name "Manufacturer")
+				(value "HKT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "02050051-1f46-416e-bb96-a1baf5e14e2f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q3")
+			(value "AO3401A")
+			(footprint "wifi-uart:SOT-23")
+			(fields
+				(field
+					(name "MPN") "AO3401A")
+				(field
+					(name "LCSC Part") "C347476")
+				(field
+					(name "Manufacturer") "UMW")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Q_PMOS_GSD")
+				(description "P-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "AO3401A")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C347476")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UMW")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "337d12a2-30a9-42e5-b892-0f576fdd23fd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q4")
+			(value "SI2305")
+			(footprint "wifi-uart:SOT-23")
+			(fields
+				(field
+					(name "MPN") "SI2305")
+				(field
+					(name "LCSC Part") "C181088")
+				(field
+					(name "Manufacturer") "HKT")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "Q_PMOS_GSD")
+				(description "P-MOSFET transistor, gate/source/drain")
+			)
+			(property
+				(name "MPN")
+				(value "SI2305")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C181088")
+			)
+			(property
+				(name "Manufacturer")
+				(value "HKT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a3cb9f21-c421-4a82-9e15-65b44cac6f93")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "100k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1003T5E")
+				(field
+					(name "LCSC Part") "C25803")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1003T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25803")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "296f6ea4-a266-479f-a9fd-600e6c567d5d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "8.2k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF8201T5E")
+				(field
+					(name "LCSC Part") "C25981")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF8201T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25981")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9cbfbc84-bd6f-4392-9704-95c209b842cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "2k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF2001T5E")
+				(field
+					(name "LCSC Part") "C22975")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF2001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C22975")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "42a4ce91-96fa-4c54-a5de-ea8a81f9d75f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "1M")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1004T5E")
+				(field
+					(name "LCSC Part") "C22935")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1004T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C22935")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ea4644a1-2e39-4db1-b8ce-84efe8782631")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "1M")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1004T5E")
+				(field
+					(name "LCSC Part") "C22935")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1004T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C22935")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "961d1cd4-8826-4117-b4f3-cfeec1f7ee66")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "73.2k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF7322T5E")
+				(field
+					(name "LCSC Part") "C14890")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF7322T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C14890")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f5d91944-9b9b-4bd3-b36e-1351b6e76858")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f3ef847f-f74e-4245-8b71-f94ea660a033")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "100k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1003T5E")
+				(field
+					(name "LCSC Part") "C25803")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1003T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25803")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6a316361-8cc4-456a-8fdb-319aad4ceda5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "5.1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF5101T5E")
+				(field
+					(name "LCSC Part") "C23186")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF5101T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23186")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ff3de7a-eb96-494d-9f41-fa3e2d76be59")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "5.1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF5101T5E")
+				(field
+					(name "LCSC Part") "C23186")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF5101T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23186")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4037dad6-8d41-4f5c-b78f-3cdb6de0ba9f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "22R DNP")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF220JT5E")
+				(field
+					(name "LCSC Part") "C23345")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF220JT5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23345")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8e3bb0d7-fb54-4ce0-b816-710b6380bd83")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "22R DNP")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF220JT5E")
+				(field
+					(name "LCSC Part") "C23345")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF220JT5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23345")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2a82e16a-10ad-4526-a08a-50cbe5b5553e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c871021a-7816-4387-b8dd-2da97b1a8dc9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b23f3412-78fd-417d-bc05-ac15eecd40a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "998620e5-798d-4008-91b6-5eaca9601003")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "4.7k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF4701T5E")
+				(field
+					(name "LCSC Part") "C23162")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF4701T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23162")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c0cce812-a1f5-4754-8926-4683f89aa81e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "4.7k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF4701T5E")
+				(field
+					(name "LCSC Part") "C23162")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF4701T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C23162")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0bf29440-487e-4e9b-91c4-a729c6cc6708")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cc5dbc84-dd8e-46bb-bc13-247b59781098")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "898efe67-4f75-48b5-887e-11561cf32e4f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3bb09f7a-579f-44e7-932f-89ebe9020422")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d0ea5a09-1fc4-4a25-b94d-c74b58b01e7b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e9fbbdc3-97fc-4a91-9bf7-289d3e9813f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "893bf394-2a6d-4925-a2e0-bf08ef9ffbce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R28")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "67a969cf-041f-49c0-a9fd-2cd634f9f411")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R29")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "76fba224-011e-4ba3-9e45-7a8f48055a75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R30")
+			(value "1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1001T5E")
+				(field
+					(name "LCSC Part") "C21190")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C21190")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "37494eb7-9712-4f05-aaf9-c5392d1c02a5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R31")
+			(value "1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1001T5E")
+				(field
+					(name "LCSC Part") "C21190")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C21190")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1815c6c8-c2d1-4c7c-b684-601933cc2f9c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1001T5E")
+				(field
+					(name "LCSC Part") "C21190")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C21190")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0ef93ca9-009a-40de-abd5-99ab8e78aae1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R33")
+			(value "10k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1002T5E")
+				(field
+					(name "LCSC Part") "C25804")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1002T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C25804")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1eef66ca-759b-40e4-a8f5-91ee689471c6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R36")
+			(value "1M")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1004T5E")
+				(field
+					(name "LCSC Part") "C22935")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1004T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C22935")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d402bb3e-ae5b-473a-8c36-ca2ab2eede9c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R37")
+			(value "1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1001T5E")
+				(field
+					(name "LCSC Part") "C21190")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C21190")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fba2109e-42d3-4214-93fe-a2197140c878")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R38")
+			(value "1k")
+			(footprint "wifi-uart:R_0603_1608Metric")
+			(fields
+				(field
+					(name "MPN") "0603WAF1001T5E")
+				(field
+					(name "LCSC Part") "C21190")
+				(field
+					(name "Manufacturer") "UNI-ROYAL")
+				(field
+					(name "Footprint") "wifi-uart:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "R_Small_US")
+				(description "Resistor, small US symbol")
+			)
+			(property
+				(name "MPN")
+				(value "0603WAF1001T5E")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C21190")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UNI-ROYAL")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8d4b3a0c-772c-40dd-913f-5ef35c168745")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW1")
+			(value "OK")
+			(footprint "wifi-uart:SW_Side_TS24CA")
+			(fields
+				(field
+					(name "MPN") "TS24CA")
+				(field
+					(name "LCSC Part") "C393942")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "Footprint") "wifi-uart:SW_Side_TS24CA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS24CA")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393942")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7339c2cb-fbfb-4a57-9479-a421e5f53025")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW2")
+			(value "UP")
+			(footprint "wifi-uart:SW_Side_TS24CA")
+			(fields
+				(field
+					(name "MPN") "TS24CA")
+				(field
+					(name "LCSC Part") "C393942")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "Footprint") "wifi-uart:SW_Side_TS24CA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS24CA")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393942")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c6366650-f3c3-468e-a25b-e8e8452a67a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW3")
+			(value "DN")
+			(footprint "wifi-uart:SW_Side_TS24CA")
+			(fields
+				(field
+					(name "MPN") "TS24CA")
+				(field
+					(name "LCSC Part") "C393942")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "Footprint") "wifi-uart:SW_Side_TS24CA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS24CA")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393942")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9817bdbd-93e8-446e-adb2-cdba2f540431")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW4")
+			(value "BOOT")
+			(footprint "wifi-uart:SW_Side_TS24CA")
+			(fields
+				(field
+					(name "MPN") "TS24CA")
+				(field
+					(name "LCSC Part") "C393942")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "Footprint") "wifi-uart:SW_Side_TS24CA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS24CA")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393942")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8bdd289d-e693-4038-b958-a64f546be34e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SW5")
+			(value "RST")
+			(footprint "wifi-uart:SW_Side_TS24CA")
+			(fields
+				(field
+					(name "MPN") "TS24CA")
+				(field
+					(name "LCSC Part") "C393942")
+				(field
+					(name "Manufacturer") "SHOU HAN")
+				(field
+					(name "Footprint") "wifi-uart:SW_Side_TS24CA")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SW_Push")
+				(description "Push button switch, generic, two pins")
+			)
+			(property
+				(name "MPN")
+				(value "TS24CA")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C393942")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2b373a4d-536a-48bb-8957-a0894fcecd6e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "GPIO0")
+			(footprint "wifi-uart:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Footprint") "wifi-uart:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eba0faca-14a0-4318-8522-a276b7a2a0e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "GPIO27")
+			(footprint "wifi-uart:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Footprint") "wifi-uart:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fdb1d7b5-b434-4087-a26e-d6849271cd55")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESPC5-32-H4")
+			(footprint "wifi-uart:COMM-SMD_ESPC5-32-H4")
+			(fields
+				(field
+					(name "MPN") "ESPC5-32-H4")
+				(field
+					(name "LCSC Part") "C52139914")
+				(field
+					(name "Manufacturer") "DOIT")
+				(field
+					(name "Footprint") "wifi-uart:COMM-SMD_ESPC5-32-H4")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "ESPC5-32-H4")
+				(description "DOIT ESP32-C5 module, pinout of ESP32-C5-WROOM-1")
+			)
+			(property
+				(name "MPN")
+				(value "ESPC5-32-H4")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C52139914")
+			)
+			(property
+				(name "Manufacturer")
+				(value "DOIT")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "47e39295-4a20-4eca-b60e-71938650a143")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "26")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TP4054")
+			(footprint "wifi-uart:SOT-23-5")
+			(fields
+				(field
+					(name "MPN") "TP4054-42-SOT25R")
+				(field
+					(name "LCSC Part") "C32574")
+				(field
+					(name "Manufacturer") "TOPPOWER")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "TP4054")
+				(description "Single cell Li-ion linear charger: 1 CHRG, 2 GND, 3 BAT, 4 VCC, 5 PROG")
+			)
+			(property
+				(name "MPN")
+				(value "TP4054-42-SOT25R")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C32574")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TOPPOWER")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9dbef5a3-70ea-428a-8848-db5cd0950f4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "RT9013-33GB-MS")
+			(footprint "wifi-uart:SOT-23-5")
+			(fields
+				(field
+					(name "MPN") "RT9013-33GB-MS")
+				(field
+					(name "LCSC Part") "C7434207")
+				(field
+					(name "Manufacturer") "MSKSEMI")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "RT9013")
+				(description "500 mA LDO, 3.3 V fixed: 1 VIN, 2 GND, 3 EN (CE), 4 NC, 5 VOUT")
+			)
+			(property
+				(name "MPN")
+				(value "RT9013-33GB-MS")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C7434207")
+			)
+			(property
+				(name "Manufacturer")
+				(value "MSKSEMI")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5fbcf0ea-c5df-4495-8632-a509842fe981")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "SX1308")
+			(footprint "wifi-uart:SOT-23-6")
+			(fields
+				(field
+					(name "MPN") "SX1308")
+				(field
+					(name "LCSC Part") "C78162")
+				(field
+					(name "Manufacturer") "SX")
+				(field
+					(name "Footprint") "wifi-uart:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "SX1308")
+				(description "1.2 MHz 2 A step-up converter: 1 SW, 2 GND, 3 FB, 4 EN, 5 IN, 6 NC")
+			)
+			(property
+				(name "MPN")
+				(value "SX1308")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C78162")
+			)
+			(property
+				(name "Manufacturer")
+				(value "SX")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "96319b99-bc4e-41d9-8ca2-7d74a6dedd43")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "RCLAMP0522P")
+			(footprint "wifi-uart:DFN-6_L1.6-W1.0-P0.50-BL")
+			(fields
+				(field
+					(name "MPN") "RCLAMP0522P")
+				(field
+					(name "LCSC Part") "C2937020")
+				(field
+					(name "Manufacturer") "TECH PUBLIC")
+				(field
+					(name "Footprint") "wifi-uart:DFN-6_L1.6-W1.0-P0.50-BL")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "RCLAMP0522P")
+				(description "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND")
+			)
+			(property
+				(name "MPN")
+				(value "RCLAMP0522P")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C2937020")
+			)
+			(property
+				(name "Manufacturer")
+				(value "TECH PUBLIC")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "48db0191-9384-4514-a0d7-1e8ebf841178")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "CST816S")
+			(footprint "wifi-uart:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm")
+			(fields
+				(field
+					(name "MPN") "CST816S")
+				(field
+					(name "LCSC Part") "C9900000128")
+				(field
+					(name "Manufacturer") "Hynitron")
+				(field
+					(name "Footprint") "wifi-uart:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "wifi-uart")
+				(part "CST816S")
+				(description "Capacitive touch controller: 1 CMOD0, 2..11 S1L..S10R, 12 S11R, 13 S12R, 14 S13R, 15 CMOD1/S14, 16 VDDA, 17 RST, 18 SCL, 19 SDA, 20 IRQ, 21 exposed pad")
+			)
+			(property
+				(name "MPN")
+				(value "CST816S")
+			)
+			(property
+				(name "LCSC Part")
+				(value "C9900000128")
+			)
+			(property
+				(name "Manufacturer")
+				(value "Hynitron")
+			)
+			(property
+				(name "Sheetname")
+				(value "wifi-uart")
+			)
+			(property
+				(name "Sheetfile")
+				(value "wifi-uart.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "970196bd-a543-4d82-bd38-29bb987d5861")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "wifi-uart")
+			(part "BAT54SDW")
+			(description "Schottky diode array 2 pair Com A, SOT-363")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode array 2 pair Com A, SOT-363")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "Battery_Cell")
+			(description "Single-cell battery")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Single-cell battery")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "-")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "CST816S")
+			(description "Capacitive touch controller: 1 CMOD0, 2..11 S1L..S10R, 12 S11R, 13 S12R, 14 S13R, 15 CMOD1/S14, 16 VDDA, 17 RST, 18 SCL, 19 SDA, 20 IRQ, 21 exposed pad")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CST816S")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitive touch controller: 1 CMOD0, 2..11 S1L..S10R, 12 S11R, 13 S12R, 14 S13R, 15 CMOD1/S14, 16 VDDA, 17 RST, 18 SCL, 19 SDA, 20 IRQ, 21 exposed pad")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CMOD0")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "S1L")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S2L")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "S3L")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "S4L")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "S5L")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "S6L")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "S7R")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "S8R")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "S9R")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "S10R")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "S11R")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "S12R")
+					(type "no_connect")
+				)
+				(pin
+					(num "14")
+					(name "S13R")
+					(type "no_connect")
+				)
+				(pin
+					(num "15")
+					(name "CMOD1")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "VDDA")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "RST")
+					(type "input")
+				)
+				(pin
+					(num "18")
+					(name "SCL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "IRQ")
+					(type "output")
+				)
+				(pin
+					(num "21")
+					(name "EP")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "C_Small")
+			(description "Unpolarized capacitor, small symbol")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "D_Schottky")
+			(description "Schottky diode")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Schottky diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "ESPC5-32-H4")
+			(description "DOIT ESP32-C5 module, pinout of ESP32-C5-WROOM-1")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESPC5-32-H4")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "DOIT ESP32-C5 module, pinout of ESP32-C5-WROOM-1")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "IO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "IO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "IO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "IO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "IO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "IO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "IO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "IO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "IO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "IO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "IO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "IO28")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "IO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "IO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "IO27")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "IO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "21")
+					(name "IO23")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "23")
+					(name "IO24")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "RX0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "TX0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "IO25")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "IO26")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "29")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "Fuse")
+			(description "Fuse")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Fuse")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "LCD_FPC_24P")
+			(description "LCD flex connector OK-14F024-04: 1+14..16+21+24 GND, 2..12 touch electrodes, 13 LEDK, 17 MOSI, 18 RESET, 19 DC, 20 SCLK, 22+23 VCC, 25..28 shell")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "LCD OK-14F024-04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "LCD flex connector OK-14F024-04: 1+14..16+21+24 GND, 2..12 touch electrodes, 13 LEDK, 17 MOSI, 18 RESET, 19 DC, 20 SCLK, 22+23 VCC, 25..28 shell")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "S1L")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "S2L")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "S3L")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "S4L")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "S5L")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "S6L")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "S7R")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "S8R")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "S9R")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "S10R")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "S11R")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "LEDK")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "MOSI")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "RESET")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "DC")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "SCLK")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "22")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "23")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "25")
+					(name "")
+					(type "power_in")
+				)
+				(pin
+					(num "26")
+					(name "")
+					(type "power_in")
+				)
+				(pin
+					(num "27")
+					(name "")
+					(type "power_in")
+				)
+				(pin
+					(num "28")
+					(name "")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "LED")
+			(description "Light emitting diode")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "L_Small")
+			(description "Inductor, small symbol")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Inductor, small symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "MicroSD_TF")
+			(description "microSD push-pull card socket (XUNPU TF-123), used in SPI mode")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TF-123")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "microSD push-pull card socket (XUNPU TF-123), used in SPI mode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "DAT2")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "DAT3/CS")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "CMD")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VDD")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "CLK")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "7")
+					(name "DAT0")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "DAT1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "CD")
+					(type "no_connect")
+				)
+				(pin
+					(num "10")
+					(name "SHELL")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "SHELL")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "SHELL")
+					(type "power_in")
+				)
+				(pin
+					(num "13")
+					(name "SHELL")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "PH2.0-4P")
+			(description "2.0 mm 4-pin header: 1 3V3_EXT, 2 GND, 3 TX, 4 RX, 5+6 shell")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "UART / 3V3")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "2.0 mm 4-pin header: 1 3V3_EXT, 2 GND, 3 TX, 4 RX, 5+6 shell")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "TX")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "RX")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "MP")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "MP")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "Q_NMOS_GSD")
+			(description "N-MOSFET transistor, gate/source/drain")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "N-MOSFET transistor, gate/source/drain")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "Q_PMOS_GSD")
+			(description "P-MOSFET transistor, gate/source/drain")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "P-MOSFET transistor, gate/source/drain")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "G")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "S")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "D")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "RCLAMP0522P")
+			(description "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "RCLAMP0522P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "I/O1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "I/O2")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "I/O1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "RT9013")
+			(description "500 mA LDO, 3.3 V fixed: 1 VIN, 2 GND, 3 EN (CE), 4 NC, 5 VOUT")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "RT9013")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "500 mA LDO, 3.3 V fixed: 1 VIN, 2 GND, 3 EN (CE), 4 NC, 5 VOUT")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "NC")
+					(type "no_connect")
+				)
+				(pin
+					(num "5")
+					(name "VOUT")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "R_Small_US")
+			(description "Resistor, small US symbol")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small US symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "SW_Push")
+			(description "Push button switch, generic, two pins")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Push button switch, generic, two pins")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "SX1308")
+			(description "1.2 MHz 2 A step-up converter: 1 SW, 2 GND, 3 FB, 4 EN, 5 IN, 6 NC")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "SX1308")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "1.2 MHz 2 A step-up converter: 1 SW, 2 GND, 3 FB, 4 EN, 5 IN, 6 NC")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "FB")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "EN")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "IN")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "NC")
+					(type "no_connect")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "TP4054")
+			(description "Single cell Li-ion linear charger: 1 CHRG, 2 GND, 3 BAT, 4 VCC, 5 PROG")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TP4054")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Single cell Li-ion linear charger: 1 CHRG, 2 GND, 3 BAT, 4 VCC, 5 PROG")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CHRG")
+					(type "open_collector")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "BAT")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "PROG")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "TestPoint")
+			(description "test point")
+			(fields
+				(field
+					(name "Reference")
+				)
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "wifi-uart")
+			(part "USB_C_16P")
+			(description "USB 2.0 Type-C receptacle: 16 contacts + 4 shell pads")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB-C 16P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "USB 2.0 Type-C receptacle: 16 contacts + 4 shell pads")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "A1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "A4")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "A5")
+					(name "CC1")
+					(type "passive")
+				)
+				(pin
+					(num "A6")
+					(name "DP1")
+					(type "passive")
+				)
+				(pin
+					(num "A7")
+					(name "DN1")
+					(type "passive")
+				)
+				(pin
+					(num "A8")
+					(name "SBU1")
+					(type "passive")
+				)
+				(pin
+					(num "A9")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "A12")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "B1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "B4")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "B5")
+					(name "CC2")
+					(type "passive")
+				)
+				(pin
+					(num "B6")
+					(name "DP2")
+					(type "passive")
+				)
+				(pin
+					(num "B7")
+					(name "DN2")
+					(type "passive")
+				)
+				(pin
+					(num "B8")
+					(name "SBU2")
+					(type "passive")
+				)
+				(pin
+					(num "B9")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "B12")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "wifi-uart")
+			(uri "${KIPRJMOD}/libs/wifi-uart.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "5")
+				(pinfunction "K_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "22")
+				(pinfunction "VCC_22")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "23")
+				(pinfunction "VCC_23")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "VDD_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "VOUT_5")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U6")
+				(pin "16")
+				(pinfunction "VDDA_16")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/BL_CTRL")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R33")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "IO4_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "/CST_INT")
+			(class "Default")
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "IO15_19")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U6")
+				(pin "20")
+				(pinfunction "IRQ_20")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "/EN")
+			(class "Default")
+			(node
+				(ref "C22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "18")
+				(pinfunction "RESET_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U6")
+				(pin "17")
+				(pinfunction "RST_17")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "5")
+			(name "/I2C_SCL")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "IO3_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U6")
+				(pin "18")
+				(pinfunction "SCL_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/I2C_SDA")
+			(class "Default")
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "IO2_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U6")
+				(pin "19")
+				(pinfunction "SDA_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "/KEY_BOOT")
+			(class "Default")
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "IO28_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/KEY_DN")
+			(class "Default")
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "IO9_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/KEY_OK")
+			(class "Default")
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "IO5_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/KEY_UP")
+			(class "Default")
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "IO8_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/LCD_DC")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "19")
+				(pinfunction "DC_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "IO24_23")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/LED_STATUS")
+			(class "Default")
+			(node
+				(ref "R30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "IO25_26")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/SD_CS")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "DAT3/CS_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "IO26_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/SD_DAT1")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "8")
+				(pinfunction "DAT1_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/SD_DAT2")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "DAT2_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/SPI_MISO")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "7")
+				(pinfunction "DAT0_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "IO23_21")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/SPI_MOSI")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "17")
+				(pinfunction "MOSI_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "CMD_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "IO7_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/SPI_SCLK")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "20")
+				(pinfunction "SCLK_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "CLK_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "IO6_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "/UART_RX")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "3")
+				(pinfunction "A_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R38")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "RX0_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "/UART_TX")
+			(class "Default")
+			(node
+				(ref "D8")
+				(pin "6")
+				(pinfunction "K_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R37")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "TX0_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "21")
+			(name "/USB_DM")
+			(class "Default")
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "IO13_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "22")
+			(name "/USB_DP")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "IO14_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "23")
+			(name "/VBAT_SENSE")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "IO1_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "24")
+			(name "/VBAT_SW")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R36")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "IO10_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "25")
+			(name "3V3_EXT")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Q3")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "3V3_IN")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "IN_5")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "27")
+			(name "5V_CHG")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "VCC_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "28")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "2")
+				(pinfunction "-_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "4")
+				(pinfunction "A_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "GND_A1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "GND_A12")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "GND_B1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "GND_B12")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "21")
+				(pinfunction "GND_21")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "25")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "26")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "27")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J2")
+				(pin "28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "10")
+				(pinfunction "SHELL_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "11")
+				(pinfunction "SHELL_11")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "12")
+				(pinfunction "SHELL_12")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "13")
+				(pinfunction "SHELL_13")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "VSS_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J5")
+				(pin "5")
+				(pinfunction "MP_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J5")
+				(pin "6")
+				(pinfunction "MP_6")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q3")
+				(pin "1")
+				(pinfunction "G_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R33")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "SW5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "GND_28")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "GND_29")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U6")
+				(pin "21")
+				(pinfunction "EP_21")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "SW_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(D4-K)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "CHRG_1")
+				(pintype "open_collector")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(D5-K)")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(D6-K)")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(D7-A)")
+			(class "Default")
+			(node
+				(ref "D7")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R30")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(J1-CC1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "CC1_A5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(J1-CC2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "CC2_B5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(J1-DN1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "DN1_A7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "DN2_B7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "I/O2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(J1-DP1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "DP1_A6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "DP2_B6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "I/O1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(J2-LEDK)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "13")
+				(pinfunction "LEDK_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(J2-S1L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "S1L_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "S1L_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(J2-S2L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "S2L_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "S2L_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(J2-S3L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "S3L_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "4")
+				(pinfunction "S3L_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "Net-(J2-S4L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "S4L_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "5")
+				(pinfunction "S4L_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "Net-(J2-S5L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "S5L_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "6")
+				(pinfunction "S5L_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "Net-(J2-S6L)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "S6L_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "7")
+				(pinfunction "S6L_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "Net-(J2-S7R)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "S7R_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "8")
+				(pinfunction "S7R_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "Net-(J2-S8R)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "S8R_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "9")
+				(pinfunction "S8R_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "Net-(J2-S9R)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "S9R_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "10")
+				(pinfunction "S9R_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "Net-(J2-S10R)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "11")
+				(pinfunction "S10R_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "11")
+				(pinfunction "S10R_11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "Net-(J2-S11R)")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "12")
+				(pinfunction "S11R_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "12")
+				(pinfunction "S11R_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "Net-(J5-RX)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "RX_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R38")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "Net-(J5-TX)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "TX_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R37")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "Net-(Q4-D)")
+			(class "Default")
+			(node
+				(ref "Q4")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "Net-(R14-Pad1)")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "Net-(R15-Pad1)")
+			(class "Default")
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "I/O2_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "Net-(U1-IO0)")
+			(class "Default")
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "IO0_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "58")
+			(name "Net-(U1-IO27)")
+			(class "Default")
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "IO27_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "59")
+			(name "Net-(U2-PROG)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "PROG_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "60")
+			(name "Net-(U4-EN)")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "EN_4")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "61")
+			(name "Net-(U4-FB)")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "FB_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "62")
+			(name "Net-(U6-CMOD0)")
+			(class "Default")
+			(node
+				(ref "C27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "CMOD0_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "Net-(U6-CMOD1)")
+			(class "Default")
+			(node
+				(ref "C28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "15")
+				(pinfunction "CMOD1_15")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "64")
+			(name "VBAT")
+			(class "Default")
+			(node
+				(ref "BT1")
+				(pin "1")
+				(pinfunction "+_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "D_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q4")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R36")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "BAT_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "65")
+			(name "VBUS")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "VBUS_A4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "VBUS_A9")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "VBUS_B4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "VBUS_B9")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "66")
+			(name "VSYS")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "S_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "EN_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "67")
+			(name "unconnected-(J1-SBU1-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "SBU1_A8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "68")
+			(name "unconnected-(J1-SBU2-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "SBU2_B8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "69")
+			(name "unconnected-(J4-CD-Pad9)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "9")
+				(pinfunction "CD_9")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "70")
+			(name "unconnected-(U1-NC-Pad20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "NC_20")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "71")
+			(name "unconnected-(U1-NC-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "NC_22")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "72")
+			(name "unconnected-(U3-NC-Pad4)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "NC_4")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "73")
+			(name "unconnected-(U4-NC-Pad6)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "NC_6")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "74")
+			(name "unconnected-(U6-S12R-Pad13)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "13")
+				(pinfunction "S12R_13")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "75")
+			(name "unconnected-(U6-S13R-Pad14)")
+			(class "Default")
+			(node
+				(ref "U6")
+				(pin "14")
+				(pinfunction "S13R_14")
+				(pintype "no_connect")
+			)
+		)
+	)
+)

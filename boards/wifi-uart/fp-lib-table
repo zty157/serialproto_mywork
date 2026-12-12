@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "wifi-uart")(type "KiCad")(uri "${KIPRJMOD}/libs/wifi-uart.pretty")(options "")(descr "Project footprints"))
+)
