@@ -438,6 +438,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "RCLAMP0522P_1"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RCLAMP0522P"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RCLAMP0522P_1_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "RCLAMP0522P_1_1_1"
+				(pin passive line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -11.43 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -11.43 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 -2.54 180)
+					(length 2.54)
+					(name "I/O2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 2.54 180)
+					(length 2.54)
+					(name "I/O1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "R_Small_US_1"
 			(pin_numbers
 				(hide yes)
@@ -1732,273 +1919,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "wifi-uart:BAT54SDW"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Schottky diode array 2 pair Com A, SOT-363"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BAT54SDW_0_1"
-				(polyline
-					(pts
-						(xy -0.635 0.635) (xy -0.635 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.905 -1.27) (xy -1.905 -0.635)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BAT54SDW_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "BAT54SDW_2_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "BAT54SDW_3_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "BAT54SDW_4_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7675,12 +7595,6 @@
 		(uuid "ed97fad5-15c2-4fb2-8a21-0eb850418e71")
 	)
 	(junction
-		(at 207.01 181.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "012b6a30-a368-4640-bb93-78e4b5e9d273")
-	)
-	(junction
 		(at 353.06 21.59)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7781,12 +7695,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "514dd715-2f6d-4139-b98b-1c8e3241aa9d")
-	)
-	(junction
-		(at 207.01 168.91)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "53b2a265-fe6b-4dee-b6db-0cd7a9411c4b")
 	)
 	(junction
 		(at 123.19 121.92)
@@ -8218,16 +8126,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 181.61) (xy 195.58 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "015d4e1c-0259-45e7-b1e0-a03c145ea4d2")
-	)
-	(wire
-		(pts
 			(xy 361.95 166.37) (xy 361.95 168.91)
 		)
 		(stroke
@@ -8255,16 +8153,6 @@
 			(type default)
 		)
 		(uuid "053422c8-b2dc-4504-8f47-5717bb6acb21")
-	)
-	(wire
-		(pts
-			(xy 207.01 168.91) (xy 208.28 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05c599b0-ab73-4d47-b93d-5bf586996d80")
 	)
 	(wire
 		(pts
@@ -9088,16 +8976,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 181.61) (xy 218.44 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4de8fcfb-1f5b-480d-a395-ccebbd9be7ce")
-	)
-	(wire
-		(pts
 			(xy 76.2 160.02) (xy 82.55 160.02)
 		)
 		(stroke
@@ -9138,16 +9016,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 168.91) (xy 218.44 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5048abb9-33b1-418f-97d7-50f1416440e8")
-	)
-	(wire
-		(pts
 			(xy 208.28 38.1) (xy 208.28 40.64)
 		)
 		(stroke
@@ -9165,16 +9033,6 @@
 			(type default)
 		)
 		(uuid "511e4087-1d44-46d8-b3bd-8d985eedf8da")
-	)
-	(wire
-		(pts
-			(xy 205.74 168.91) (xy 207.01 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "522e5afc-a570-42f3-809b-8bfa4312d15e")
 	)
 	(wire
 		(pts
@@ -9398,16 +9256,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 176.53) (xy 207.01 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61048704-3ea0-4d08-aba2-2ef1c26c3db2")
-	)
-	(wire
-		(pts
 			(xy 53.34 170.18) (xy 53.34 172.72)
 		)
 		(stroke
@@ -9465,16 +9313,6 @@
 			(type default)
 		)
 		(uuid "635343e4-7de0-46a8-9d6b-c5e44981c77c")
-	)
-	(wire
-		(pts
-			(xy 207.01 181.61) (xy 208.28 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "649b387d-1f6e-4805-b5a0-bbbb13159f8d")
 	)
 	(wire
 		(pts
@@ -9595,16 +9433,6 @@
 			(type default)
 		)
 		(uuid "6cde54ba-92f9-4cbb-ac4d-c01bf4045a16")
-	)
-	(wire
-		(pts
-			(xy 198.12 168.91) (xy 195.58 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d551271-7996-4361-88dc-8ae91af73337")
 	)
 	(wire
 		(pts
@@ -9735,16 +9563,6 @@
 			(type default)
 		)
 		(uuid "7426d93b-acf1-4249-aab0-a632402d7bb4")
-	)
-	(wire
-		(pts
-			(xy 198.12 181.61) (xy 195.58 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74a5f5c3-5604-4ce7-a33f-22e51d9713aa")
 	)
 	(wire
 		(pts
@@ -10028,16 +9846,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 181.61) (xy 207.01 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d33f2ea-5118-4da4-b8bf-b7e0aa745e28")
-	)
-	(wire
-		(pts
 			(xy 281.94 57.15) (xy 314.96 57.15)
 		)
 		(stroke
@@ -10125,16 +9933,6 @@
 			(type default)
 		)
 		(uuid "95388397-9ea5-4096-9baa-3e5f1243e983")
-	)
-	(wire
-		(pts
-			(xy 218.44 181.61) (xy 218.44 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95751398-d7a0-4ab8-9df0-273568aacdf6")
 	)
 	(wire
 		(pts
@@ -10308,16 +10106,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 168.91) (xy 195.58 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0c4d0b1-4cc8-4ec4-8adc-4833816f0dfb")
-	)
-	(wire
-		(pts
 			(xy 43.18 38.1) (xy 43.18 40.64)
 		)
 		(stroke
@@ -10435,16 +10223,6 @@
 			(type default)
 		)
 		(uuid "ad346873-5f28-4e4d-9eb1-d9b0f389f7f7")
-	)
-	(wire
-		(pts
-			(xy 207.01 176.53) (xy 207.01 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae748ffe-8a7d-49b7-994e-ea903042476d")
 	)
 	(wire
 		(pts
@@ -10998,16 +10776,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 163.83) (xy 207.01 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db7ad3a1-fe73-4c43-9507-5e5a587d86d4")
-	)
-	(wire
-		(pts
 			(xy 63.5 220.98) (xy 68.58 220.98)
 		)
 		(stroke
@@ -11135,16 +10903,6 @@
 			(type default)
 		)
 		(uuid "e3cde82a-2f95-4702-9187-a34a6863f7d6")
-	)
-	(wire
-		(pts
-			(xy 207.01 163.83) (xy 207.01 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5dab798-7139-4013-a66a-1870b0e7e694")
 	)
 	(wire
 		(pts
@@ -11285,16 +11043,6 @@
 			(type default)
 		)
 		(uuid "f076c7be-1a8a-476a-9e76-a19d0e72f40e")
-	)
-	(wire
-		(pts
-			(xy 215.9 168.91) (xy 218.44 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0dbfa52-9e74-4675-909f-da111887e870")
 	)
 	(wire
 		(pts
@@ -12481,6 +12229,116 @@
 		)
 	)
 	(symbol
+		(lib_name "RCLAMP0522P_1")
+		(lib_id "wifi-uart:RCLAMP0522P")
+		(at 207.01 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "064bb5a0-d57e-43ff-a20c-12d5add48aa8")
+		(property "Reference" "D8"
+			(at 207.01 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RCLAMP0522P-TP"
+			(at 207.01 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "wifi-uart:DFN-6_L1.6-W1.0-P0.50-BL"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TECH PUBLIC"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "MPN" "RCLAMP0522P-TP"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "LCSC Part" "C2937020"
+			(at 207.01 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "2"
+			(uuid "b388f8da-2a2d-4d77-b897-5699d3c1c280")
+		)
+		(pin "6"
+			(uuid "d5e4ca5e-7154-4fdb-87b1-df6272ad58fa")
+		)
+		(pin "5"
+			(uuid "d01d9bfb-7277-49ca-9670-ccbe72f6f228")
+		)
+		(pin "4"
+			(uuid "63ee001b-3251-43c9-8489-c02c25bdbb00")
+		)
+		(pin "3"
+			(uuid "f30e84fc-9537-4719-8d93-4df103a2f0d3")
+		)
+		(pin "1"
+			(uuid "b5fb302d-851b-4755-9e2e-71200ac1d6a3")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "wifi-uart:R_Small_US")
 		(at 281.94 54.61 0)
 		(unit 1)
@@ -13001,535 +12859,6 @@
 				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
 					(reference "#PWR017")
 					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "wifi-uart:BAT54SDW")
-		(at 201.93 168.91 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b778b0a-cbc9-4431-afac-d3f0b5d15c77")
-		(property "Reference" "D8"
-			(at 201.93 172.72 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "BAT54SDW"
-			(at 201.93 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "wifi-uart:SOT-363_SC-70-6"
-			(at 201.93 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 201.93 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54SDW"
-			(at 201.93 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C77323"
-			(at 201.93 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing"
-			(at 201.93 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1fb1d84-983d-4ff1-af98-80a500708104")
-		)
-		(pin "6"
-			(uuid "08da94fa-5cac-4040-8694-3e9e8ea1bf9f")
-		)
-		(pin "4"
-			(uuid "0cf98827-32f8-432c-9c7f-6c65486582e9")
-		)
-		(pin "5"
-			(uuid "bfdb975d-fe44-4018-a0c1-2abf63ecb0c9")
-		)
-		(pin "3"
-			(uuid "d541beaf-802e-4e93-b0d3-71ebb19b114f")
-		)
-		(pin "2"
-			(uuid "5ff44e0d-91ed-460a-9270-ca80780fcc6f")
-		)
-		(pin "3"
-			(uuid "3246e6f5-b7b3-4edc-b603-b06e47de9b15")
-		)
-		(pin "6"
-			(uuid "e289d2ed-f9e4-4825-825a-522ff1f7dcec")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "wifi-uart:BAT54SDW")
-		(at 212.09 168.91 180)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b778b0a-cbc9-4431-afac-d3f0b5d15c78")
-		(property "Reference" "D8"
-			(at 212.09 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "BAT54SDW"
-			(at 212.09 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "wifi-uart:SOT-363_SC-70-6"
-			(at 212.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 212.09 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54SDW"
-			(at 212.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C77323"
-			(at 212.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing"
-			(at 212.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ad092aa5-1d7a-46be-9b4e-c2510080260e")
-		)
-		(pin "6"
-			(uuid "42580dbd-15d5-44ec-8dc3-51caaf8c859a")
-		)
-		(pin "5"
-			(uuid "ecef1526-8cf4-4d33-a525-423dfe751e2e")
-		)
-		(pin "4"
-			(uuid "143c4907-56c1-4b0d-8655-b0214f9d1946")
-		)
-		(pin "3"
-			(uuid "9eaa2e97-a4ee-4103-972a-9dc950b8c5c8")
-		)
-		(pin "3"
-			(uuid "2cc7d55e-57bf-4416-ada9-a2eb329dfa1d")
-		)
-		(pin "6"
-			(uuid "7f4ceec5-a141-45c6-8f89-69c1b5dcf1c1")
-		)
-		(pin "1"
-			(uuid "6f0aabc8-5634-43d8-aa6b-b876bc2a9df0")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "D8")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "wifi-uart:BAT54SDW")
-		(at 201.93 181.61 180)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b778b0a-cbc9-4431-afac-d3f0b5d15c79")
-		(property "Reference" "D8"
-			(at 201.93 185.42 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "BAT54SDW"
-			(at 201.93 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "wifi-uart:SOT-363_SC-70-6"
-			(at 201.93 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 201.93 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54SDW"
-			(at 201.93 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C77323"
-			(at 201.93 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing"
-			(at 201.93 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "e8151e9a-1064-4c58-a93a-42a18a586770")
-		)
-		(pin "4"
-			(uuid "5c786a9a-eb13-47fd-9b75-2d70fe0fc655")
-		)
-		(pin "6"
-			(uuid "caf75b3d-5742-4aee-af5b-c8700fc2691d")
-		)
-		(pin "1"
-			(uuid "76f65eb6-4ddd-4b2e-bed1-e885f4a7f486")
-		)
-		(pin "3"
-			(uuid "580b5988-c142-49fe-85dd-8793a435d93d")
-		)
-		(pin "6"
-			(uuid "ad6dc63b-be24-4939-9885-2c9fc8fb4c04")
-		)
-		(pin "5"
-			(uuid "cd461b59-e4d9-4b1e-8481-8f241dd718a1")
-		)
-		(pin "2"
-			(uuid "94bdaf30-f526-41f7-a86f-a672862f85eb")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "D8")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "wifi-uart:BAT54SDW")
-		(at 212.09 181.61 180)
-		(unit 4)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b778b0a-cbc9-4431-afac-d3f0b5d15c7a")
-		(property "Reference" "D8"
-			(at 212.09 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Value" "BAT54SDW"
-			(at 212.09 185.42 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify top)
-			)
-		)
-		(property "Footprint" "wifi-uart:SOT-363_SC-70-6"
-			(at 212.09 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 212.09 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BAT54SDW"
-			(at 212.09 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C77323"
-			(at 212.09 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing"
-			(at 212.09 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "de412597-ae49-4fca-9a1c-bdcff1de9435")
-		)
-		(pin "5"
-			(uuid "b9c72858-a090-40bb-9ae4-f365be4184d9")
-		)
-		(pin "6"
-			(uuid "944f4969-8f92-40b3-9dfd-f8fe4de5e8df")
-		)
-		(pin "6"
-			(uuid "3c975043-a0fa-4209-8314-93ee91b4274a")
-		)
-		(pin "4"
-			(uuid "f743f307-bb6e-4c7d-a9af-8ba43601a684")
-		)
-		(pin "3"
-			(uuid "a5d1dde1-f293-4be3-aa29-b57d518fb103")
-		)
-		(pin "1"
-			(uuid "626c33e0-1c72-4550-a4db-e704eeb44400")
-		)
-		(pin "2"
-			(uuid "03423b71-1708-4d5c-993c-644c45fb8a3e")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "D8")
-					(unit 4)
 				)
 			)
 		)
@@ -14660,84 +13989,6 @@
 			(project "wifi-uart"
 				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 195.58 171.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3153ed97-f0f9-49e5-8188-7b25d51b426c")
-		(property "Reference" "#PWR053"
-			(at 195.58 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 195.58 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 195.58 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ef017fe-8bc5-4cd5-b85d-70bfadde0434")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -19663,84 +18914,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 195.58 184.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "79bbb8b9-5aea-41b0-ba6e-2ff1fd091f21")
-		(property "Reference" "#PWR055"
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 195.58 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 195.58 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dab5e653-3c41-46a8-a5ae-d9bb2333a1a5")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "wifi-uart:LCD_FPC_24P")
 		(at 358.14 59.69 0)
 		(unit 1)
@@ -21282,83 +20455,6 @@
 			(project "wifi-uart"
 				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
 					(reference "#PWR038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 218.44 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8e11a68e-79e4-4342-9258-ab2720cb9b76")
-		(property "Reference" "#PWR054"
-			(at 218.44 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 218.44 160.02 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba7a9e07-17cc-423e-a00f-b0f2fa71129f")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -26189,83 +25285,6 @@
 			(project "wifi-uart"
 				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
 					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 218.44 176.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d8619c07-db21-4838-bbfc-8d9ebac7df3a")
-		(property "Reference" "#PWR056"
-			(at 218.44 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 218.44 172.72 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 218.44 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "60798a45-1920-4474-a10e-bee843e82a30")
-		)
-		(instances
-			(project "wifi-uart"
-				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
-					(reference "#PWR056")
 					(unit 1)
 				)
 			)
