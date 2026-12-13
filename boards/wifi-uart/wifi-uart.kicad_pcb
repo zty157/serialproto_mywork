@@ -24161,7 +24161,7 @@
 	)
 	(via
 		(at 102.533906 28.635995)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/RX")
@@ -24305,7 +24305,7 @@
 	)
 	(via
 		(at 103.258906 29.585995)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/TX")
@@ -24761,7 +24761,7 @@
 	)
 	(via
 		(at 110.224013 29.239013)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/CST_INT")
@@ -24769,7 +24769,7 @@
 	)
 	(via
 		(at 119.084013 31.379013)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/CST_INT")
@@ -24857,7 +24857,7 @@
 	)
 	(via
 		(at 120.174742 36.441357)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/SPI_MOSI")
@@ -24865,7 +24865,7 @@
 	)
 	(via
 		(at 127.585298 24.096578)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/SPI_MOSI")
@@ -24993,7 +24993,7 @@
 	)
 	(via
 		(at 110.954742 38.681357)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/LCD_DC")
@@ -25001,7 +25001,7 @@
 	)
 	(via
 		(at 131.494742 38.361357)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/LCD_DC")
@@ -25113,7 +25113,7 @@
 	)
 	(via
 		(at 133.781357 31.289983)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/SPI_MISO")
@@ -25153,7 +25153,7 @@
 	)
 	(via
 		(at 137.350013 33.225013)
-		(size 0.6)
+		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/SD_CS")
