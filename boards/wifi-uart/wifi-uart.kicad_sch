@@ -15778,7 +15778,7 @@
 				)
 			)
 		)
-		(property "Footprint" "wifi-uart:BatteryPads_SolderWire-0.25sqmm_1x02_P4.2mm_D0.85mm"
+		(property "Footprint" "wifi-uart:SolderWirePad_1x02_SMD_1x2mm_P3.81mm_DERIVED"
 			(at 109.22 185.42 0)
 			(hide yes)
 			(show_name no)
