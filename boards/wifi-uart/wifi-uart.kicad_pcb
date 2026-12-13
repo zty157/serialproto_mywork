@@ -7630,14 +7630,14 @@
 		(layer "B.Cu")
 		(uuid "0287e3fe-733a-4560-86a4-59e4a715240e")
 		(transform
-			(translate 117.55 25.05)
+			(translate 118.05 24.75)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D6"
-			(at 16.55 1.45 180)
+			(at 17.05 1.15 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "0398dbc0-6bfa-425b-b85a-d60439af7a61")
@@ -7649,7 +7649,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at 16.55 -0.05 180)
+			(at 17.05 -0.35 180)
 			(layer "F.Fab")
 			(uuid "f9155b84-d8c0-43a5-9015-39ec63511722")
 			(effects
@@ -7660,7 +7660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.55 1.45 180)
+			(at 17.05 1.15 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3714109b-d44b-4e72-bee3-85b9b9d730b4")
@@ -7671,7 +7671,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 16.55 1.45 180)
+			(at 17.05 1.15 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "56633102-fe01-49aa-b777-d2d1665cfff1")
@@ -7686,7 +7686,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e49e4894-16c2-4dda-aa7a-0a4e4cbc99f0")
+			(uuid "aa1d87f7-6ac9-4424-bc5b-1e01a5762101")
 			(effects
 				(font
 					(size 1 1)
@@ -7699,7 +7699,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d678d2f-fd03-4f8b-ad95-ed57be09c5d0")
+			(uuid "d4578df2-d9f8-4149-b39e-93618c2c29f1")
 			(effects
 				(font
 					(size 1 1)
@@ -7711,7 +7711,7 @@
 			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a3579aeb-ca29-4616-a316-73f4de0978f9")
+			(uuid "4070c0c8-c457-457f-95f1-12645fcabde4")
 			(effects
 				(font
 					(size 1 1)
@@ -7724,7 +7724,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "52ebab48-01d6-4120-9d31-8f94e59c4287")
+			(uuid "ef987477-4c2c-42e5-a7a2-5df96c2da370")
 			(effects
 				(font
 					(size 1 1)
@@ -7736,7 +7736,7 @@
 			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "bea24499-eb63-4a5c-ae73-58158a864a29")
+			(uuid "2f89ec66-981b-4ce9-9039-f61f19f1324c")
 			(effects
 				(font
 					(size 1 1)
@@ -7749,7 +7749,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "411b604f-967e-4e47-ae2a-ef1f57965a8b")
+			(uuid "68a96c63-22af-4589-bd1c-b6b15ae6010c")
 			(effects
 				(font
 					(size 1 1)
@@ -7762,7 +7762,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ea6bf7e1-379c-4f9a-aafa-0f8c19412ec9")
+			(uuid "5a567f64-d9bf-4439-b6e5-fdbc59c91bd1")
 			(effects
 				(font
 					(size 1 1)
@@ -12289,14 +12289,14 @@
 		(layer "B.Cu")
 		(uuid "39d15f6d-f419-4fcb-8d3e-de651881e8b9")
 		(transform
-			(translate 111.85 24.65)
+			(translate 112.34 24.25)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at 0.4 0.49 90)
+			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "f3e98b80-05ee-45c2-b9f0-d9f67dec6ba5")
@@ -12309,7 +12309,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 1.9 0.49 90)
+			(at 1.5 0 90)
 			(layer "B.Fab")
 			(uuid "30c72d4d-e5c0-4295-90f6-5362810ea344")
 			(effects
@@ -12321,7 +12321,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0.4 0.49 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b5f964f6-3c79-4034-9b76-dbeeb4449150")
@@ -12333,7 +12333,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0.4 0.49 90)
+			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "716b6d5f-0150-4c7a-90bb-336532977178")
@@ -12349,7 +12349,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c2ac59b8-e73c-40d3-8541-729f94e7d832")
+			(uuid "420cbc0f-2f91-4659-97bf-d31c30ac77e4")
 			(effects
 				(font
 					(size 1 1)
@@ -12362,7 +12362,7 @@
 			(at 0 0 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "ea1c3bfd-cfe6-49e3-845a-49150bcd3dbc")
+			(uuid "79282827-22e3-4de5-9bcf-f3811d6addac")
 			(effects
 				(font
 					(size 1 1)
@@ -12376,7 +12376,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3d899b10-7962-4a0d-9eb6-7af20fd09be4")
+			(uuid "f93873be-df64-440e-ab52-4e8ab2892f33")
 			(effects
 				(font
 					(size 1 1)
@@ -12390,7 +12390,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "130a1f02-24be-4bf5-b7d0-825a99150fc6")
+			(uuid "53aeaaac-4581-462e-b48f-6d1815678772")
 			(effects
 				(font
 					(size 1 1)
@@ -16488,14 +16488,14 @@
 		(layer "B.Cu")
 		(uuid "718627ac-a08d-4168-8f6f-eb0397d8c7c4")
 		(transform
-			(translate 115.8 21.35)
+			(translate 115.32 21.25)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at -0.2 0.53 0)
+			(at 0.28 0.63 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "6ae4e15d-abbb-42ed-92f0-89d9e96897fb")
@@ -16508,7 +16508,7 @@
 			)
 		)
 		(property "Value" "2k"
-			(at -0.2 -0.97 0)
+			(at 0.28 -0.87 0)
 			(layer "B.Fab")
 			(uuid "6b3f5e60-62cc-4c6d-9e76-66bc4b686a2a")
 			(effects
@@ -16520,7 +16520,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.2 0.53 0)
+			(at 0.28 0.63 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "cdc8f600-761f-4d2c-b5fa-b1453e26b00f")
@@ -16532,7 +16532,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.2 0.53 0)
+			(at 0.28 0.63 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9ac2161b-2f89-4c0d-9b56-a52e3eb1d627")
@@ -16548,7 +16548,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d07e64f5-61b5-493b-8039-d7b513e3b266")
+			(uuid "1def2964-6541-454f-bb3c-e65f99b75847")
 			(effects
 				(font
 					(size 1 1)
@@ -16561,7 +16561,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "6508b362-a240-48d4-9ec1-fbe3bedb679a")
+			(uuid "6df58595-2524-4f62-babf-18a00c6855b7")
 			(effects
 				(font
 					(size 1 1)
@@ -16575,7 +16575,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8b9f8cfa-e5e2-450c-86f7-08dd04be158f")
+			(uuid "87810ea4-de29-4b79-8cf7-1fbcef45c49c")
 			(effects
 				(font
 					(size 1 1)
@@ -16589,7 +16589,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7f870f5d-5f67-4805-a1a5-2d3141d5dfbb")
+			(uuid "d9a27831-8304-4691-9208-3c1451964585")
 			(effects
 				(font
 					(size 1 1)
@@ -16698,14 +16698,14 @@
 		(layer "B.Cu")
 		(uuid "753b4857-dab0-4009-a41d-f1e4edf7e4eb")
 		(transform
-			(translate 115.44 26.65)
-			(rotate 180)
+			(translate 113.86 27.45)
+			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -0.4 1.71 180)
+			(at -2.51 -1.98 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "ab382e88-1618-430b-aa17-705ecc7fedbd")
@@ -16718,7 +16718,7 @@
 			)
 		)
 		(property "Value" "8.2k"
-			(at -0.4 3.21 180)
+			(at -4.01 -1.98 270)
 			(layer "B.Fab")
 			(uuid "ea37642e-5163-43c6-87eb-8c3a101e3af6")
 			(effects
@@ -16730,7 +16730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.4 1.71 180)
+			(at -2.51 -1.98 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "db6901c0-8b3a-40c5-a4be-755d962b4070")
@@ -16742,7 +16742,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.4 1.71 180)
+			(at -2.51 -1.98 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d0ef2e2d-ee6c-4b2e-ad48-60336dad6925")
@@ -16754,11 +16754,11 @@
 			)
 		)
 		(property "MPN" "0603WAF8201T5E"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d1cce179-2e78-4f73-8275-e99f884a7c3f")
+			(uuid "1e5f8841-0178-4766-b572-5bb4080ce439")
 			(effects
 				(font
 					(size 1 1)
@@ -16768,10 +16768,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "20c5e247-9c67-438c-b129-dbb59460b6fb")
+			(uuid "eb6ae213-1203-4160-a066-1340ade6630a")
 			(effects
 				(font
 					(size 1 1)
@@ -16781,11 +16781,11 @@
 			)
 		)
 		(property "LCSC Part" "C25981"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "99a501e9-08db-4ecb-8b32-7a2d364c6f69")
+			(uuid "49295b9a-8293-4987-baac-0c1905288b60")
 			(effects
 				(font
 					(size 1 1)
@@ -16795,11 +16795,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 180)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e6e82e25-d811-4015-b3a3-e43a5972f646")
+			(uuid "de6995db-92db-4371-bde3-212d19fb9beb")
 			(effects
 				(font
 					(size 1 1)
@@ -16862,7 +16862,7 @@
 			(uuid "07196e1f-17e4-4797-8068-955408be9557")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "B.Fab")
 			(uuid "a89e5453-a77a-4b0b-ac38-b06e11c0568f")
 			(effects
@@ -16874,7 +16874,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 180)
+			(at -0.825 0 270)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -16883,7 +16883,7 @@
 			(uuid "89b5babd-9aa0-42b8-b9b3-1dbd73685af2")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 180)
+			(at 0.825 0 270)
 			(size 0.8 0.95)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
@@ -18801,14 +18801,14 @@
 		(layer "B.Cu")
 		(uuid "93e7b06e-89aa-4b49-8d3b-cfb7ff4e4480")
 		(transform
-			(translate 114.05 25.05)
+			(translate 114.65 24.75)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D5"
-			(at 16.25 1.45 180)
+			(at 16.85 1.15 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "44e9795c-eb07-41ef-8f2d-b549cb2d5899")
@@ -18820,7 +18820,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at 16.25 -0.05 180)
+			(at 16.85 -0.35 180)
 			(layer "F.Fab")
 			(uuid "73bf20d0-70e4-49c6-b280-8de36b83f0f3")
 			(effects
@@ -18831,7 +18831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.25 1.45 180)
+			(at 16.85 1.15 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f016f31f-e7d0-4138-878e-96e40f51c739")
@@ -18842,7 +18842,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 16.25 1.45 180)
+			(at 16.85 1.15 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3642ce44-c920-4a7e-916d-9e7fedb8b099")
@@ -18857,7 +18857,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c6e5fcef-fe57-408c-a73f-bc254e15909e")
+			(uuid "110f5229-4d6f-4523-9cb2-d9506d9e56c4")
 			(effects
 				(font
 					(size 1 1)
@@ -18870,7 +18870,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "68f0116a-f35e-4c0b-82bd-9e25f07d2eb4")
+			(uuid "4f7c5786-acc8-4366-b78e-da5030bb0808")
 			(effects
 				(font
 					(size 1 1)
@@ -18882,7 +18882,7 @@
 			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ecd136a4-9827-4a2f-a907-4eb3219fda61")
+			(uuid "47a666ab-f0dd-4da3-9f63-442353ce0dc4")
 			(effects
 				(font
 					(size 1 1)
@@ -18895,7 +18895,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c032b6a-ab5b-4936-a057-a22fc0443c6e")
+			(uuid "1de5695a-e51d-4c6f-969b-c1796678fbad")
 			(effects
 				(font
 					(size 1 1)
@@ -18907,7 +18907,7 @@
 			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c1d23c8a-0e46-4e1d-8eac-cfb1edc7dd76")
+			(uuid "34685d66-5b31-4b36-ae51-84a0bd0e84f5")
 			(effects
 				(font
 					(size 1 1)
@@ -18920,7 +18920,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2be516c1-b9cd-4800-8c8d-d3cb2d77e1f0")
+			(uuid "d59952ae-1205-489c-8a89-3ec8be037850")
 			(effects
 				(font
 					(size 1 1)
@@ -18933,7 +18933,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a489175e-0498-42c0-80c1-826b5e0e8315")
+			(uuid "9d05fd7f-a3f0-47d8-88ac-35f8e5e60752")
 			(effects
 				(font
 					(size 1 1)
@@ -21377,14 +21377,14 @@
 		(layer "B.Cu")
 		(uuid "aaf1c7f1-2a63-4dc6-bfe6-d8c0ddf3d15d")
 		(transform
-			(translate 114.05 23.15)
+			(translate 114.65 22.95)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D7"
-			(at 19.45 -0.45 180)
+			(at 20.05 -0.65 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e2e047d3-a59a-495d-a419-b40e35676359")
@@ -21396,7 +21396,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at 19.45 -1.95 180)
+			(at 20.05 -2.15 180)
 			(layer "F.Fab")
 			(uuid "3034fc32-6bed-4da2-b4e4-4810ecd192b1")
 			(effects
@@ -21407,7 +21407,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.45 -0.45 180)
+			(at 20.05 -0.65 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7d69a5d3-0193-4116-9be5-326555070edc")
@@ -21418,7 +21418,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 19.45 -0.45 180)
+			(at 20.05 -0.65 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d06746a6-d0a3-4fd5-8111-ef9d41239a34")
@@ -21432,7 +21432,7 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d8d5df5a-0bc2-4df0-afa8-7d5df3f160cb")
+			(uuid "d19e1ef1-7812-48c4-a8fe-471899a42726")
 			(effects
 				(font
 					(size 1 1)
@@ -21445,7 +21445,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "770ee111-5f8b-440e-bb98-69803ff2ec77")
+			(uuid "90075b9f-4ad3-4535-9961-4f17b1bcaa6a")
 			(effects
 				(font
 					(size 1 1)
@@ -21457,7 +21457,7 @@
 			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "dac60932-7d28-45ba-9dba-811b4345644f")
+			(uuid "a87beefe-a52c-4977-8102-7db98e27676f")
 			(effects
 				(font
 					(size 1 1)
@@ -21470,7 +21470,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9ec4fb5d-ff9f-478d-8644-5616acbf8066")
+			(uuid "7d46ba76-9417-4473-a285-eb27d4935c61")
 			(effects
 				(font
 					(size 1 1)
@@ -21483,7 +21483,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7537d54-fcb2-4a13-80f5-a8e79b462902")
+			(uuid "0cf03e27-a11b-4899-8066-c0f144eaed7c")
 			(effects
 				(font
 					(size 1 1)
@@ -22872,14 +22872,14 @@
 		(layer "B.Cu")
 		(uuid "e6ae45f0-c993-4554-bc9f-e2d55f1665c2")
 		(transform
-			(translate 117.55 23.15)
+			(translate 118.05 22.95)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "LED")
 		(property "Reference" "D4"
-			(at -1.95 0.27 180)
+			(at -2.45 0.47 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "9aae3928-d0d7-450b-bdb5-3b3e659de799")
@@ -22892,7 +22892,7 @@
 			)
 		)
 		(property "Value" "RED"
-			(at -1.95 -1.23 180)
+			(at -2.45 -1.03 180)
 			(layer "B.Fab")
 			(uuid "91847c70-bee8-48af-b0b3-7cf700c85dd9")
 			(effects
@@ -22904,7 +22904,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -1.95 0.27 180)
+			(at -2.45 0.47 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "756daf8c-3bc3-4c96-b0ca-c297c7ecf222")
@@ -22916,7 +22916,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -1.95 0.27 180)
+			(at -2.45 0.47 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "55c28e66-921f-42fa-a097-2610ab556296")
@@ -22932,7 +22932,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d6ad2d55-d1a0-4e2b-8e10-0987502ce9fe")
+			(uuid "250b392d-6611-4d18-9e16-70837799452e")
 			(effects
 				(font
 					(size 1 1)
@@ -22945,7 +22945,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "0b7e9db6-2e42-4315-80f1-8c3f385b6109")
+			(uuid "60f066c6-0801-4f96-b0c2-1e8c957ce53b")
 			(effects
 				(font
 					(size 1 1)
@@ -22959,7 +22959,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7aa6e619-edda-4ce3-a94e-175e95a63392")
+			(uuid "aeee76ce-1be6-422c-9e90-7498a92691af")
 			(effects
 				(font
 					(size 1 1)
@@ -22973,7 +22973,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c0f1e598-168d-46df-a3dd-b5584d62947b")
+			(uuid "b2caf1d9-6451-4a8e-87a4-dd4dda392b16")
 			(effects
 				(font
 					(size 1 1)
