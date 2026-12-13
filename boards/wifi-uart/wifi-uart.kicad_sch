@@ -16218,25 +16218,23 @@
 		(dnp no)
 		(uuid "46893980-564c-47b6-928f-8a4a8e148d05")
 		(property "Reference" "BT1"
-			(at 106.68 184.15 0)
+			(at 110.49 173.99 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
 		(property "Value" "BAT 3.7V"
-			(at 106.68 186.69 0)
+			(at 110.49 176.53 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
 		(property "Footprint" "wifi-uart:BatteryPads_SolderWire-0.25sqmm_1x02_P4.2mm_D0.85mm"
