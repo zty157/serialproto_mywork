@@ -1893,14 +1893,14 @@
 		(layer "F.Cu")
 		(uuid "752af214-743c-4167-9b86-fc5a64df05de")
 		(transform
-			(translate 118 30.55)
+			(translate 118.25 30.55)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q5"
-			(at -0.07 -2.3 0)
+			(at -0.32 -2.3 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6472c133-7087-4778-9b70-813b9e51e8a9")
@@ -1912,7 +1912,7 @@
 			)
 		)
 		(property "Value" "SI2305"
-			(at -0.07 -0.8 0)
+			(at -0.32 -0.8 0)
 			(layer "F.Fab")
 			(uuid "e11dbe43-45b8-4b7d-b3e1-54344725c552")
 			(effects
@@ -1923,7 +1923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.07 -2.3 0)
+			(at -0.32 -2.3 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8174b6b-49ef-47b7-a755-1b1f76d7ee42")
@@ -1934,7 +1934,7 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, gate/source/drain"
-			(at -0.07 -2.3 0)
+			(at -0.32 -2.3 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fbbfc47-71cb-4370-9ab9-204c957b3c2f")
@@ -1948,7 +1948,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a3b19c01-6114-4f61-95ff-27c8873552d4")
+			(uuid "dbec671b-f4d9-4c5f-99df-34949ad068bd")
 			(effects
 				(font
 					(size 1 1)
@@ -1961,7 +1961,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec5265bf-0048-4e28-b693-38144ec39f1b")
+			(uuid "5704d147-8870-4df0-90d9-fcf4fb444e13")
 			(effects
 				(font
 					(size 1 1)
@@ -6585,14 +6585,14 @@
 		(layer "F.Cu")
 		(uuid "e773b766-a461-4f96-a894-840af05e77b6")
 		(transform
-			(translate 114.65 28.6)
+			(translate 117.65 27.85)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R39"
-			(at 0.33 1.41 180)
+			(at 3.33 0.66 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f294c200-1fcb-494b-a6ba-f803b29692b4")
@@ -6604,7 +6604,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 0.33 -0.09 180)
+			(at 3.33 -0.84 180)
 			(layer "F.Fab")
 			(uuid "d7834a5b-97c9-498b-95ca-1211c54b0e52")
 			(effects
@@ -6615,7 +6615,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0.33 1.41 180)
+			(at 3.33 0.66 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6d949b57-688a-419f-9866-11a020cde9da")
@@ -6626,7 +6626,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0.33 1.41 180)
+			(at 3.33 0.66 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b432f23d-363c-4028-a227-103c0201bdf6")
@@ -6640,7 +6640,7 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a6471631-50fd-4f35-a541-19e217e9baef")
+			(uuid "ea0c61c0-244e-42e7-9d39-4530eded429f")
 			(effects
 				(font
 					(size 1 1)
@@ -6653,7 +6653,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9cfe5872-2900-4c0c-860a-e742fca143a3")
+			(uuid "2ef9eb24-7a43-47dc-9512-901838eab0a3")
 			(effects
 				(font
 					(size 1 1)
@@ -7185,14 +7185,14 @@
 		(layer "F.Cu")
 		(uuid "fd48547c-174b-443d-bf42-37e754bcbed8")
 		(transform
-			(translate 111.85 28.68)
+			(translate 111.85 28.6)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R20"
-			(at 0 0 0)
+			(at 0 0.08 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "935c8bcc-1295-4cc9-99d1-2534a02a2eae")
@@ -7204,7 +7204,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 0 1.5 0)
+			(at 0 1.58 0)
 			(layer "F.Fab")
 			(uuid "efc91878-f56f-49a2-880c-90c6fea554e3")
 			(effects
@@ -7215,7 +7215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0.08 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "be9d56b9-ef91-4764-a8b5-7dcb1507d505")
@@ -7226,7 +7226,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0.08 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e5e79d0c-6107-40e3-b2a8-5d731166635b")
@@ -7241,7 +7241,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7fdf681e-02f9-47e3-951a-3a6d77489dd3")
+			(uuid "ff889c9f-2c1d-4fa5-97e5-7581deab574e")
 			(effects
 				(font
 					(size 1 1)
@@ -7253,7 +7253,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "3f39098b-cc67-47bc-9fe4-fe7f4c241e5e")
+			(uuid "5591542e-b761-43af-b90e-39f60b748cf3")
 			(effects
 				(font
 					(size 1 1)
@@ -7266,7 +7266,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "50fd13ee-fa12-4cc3-b11e-d49173149bb2")
+			(uuid "00f634e7-c3a1-4538-b81e-3b247cf5a845")
 			(effects
 				(font
 					(size 1 1)
@@ -7279,7 +7279,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13cb18c8-211c-49e6-afb5-4c6eb2ad83c6")
+			(uuid "18ce6ff0-48b8-44b3-bb41-b96bcb0e7c94")
 			(effects
 				(font
 					(size 1 1)
@@ -7386,14 +7386,14 @@
 		(layer "F.Cu")
 		(uuid "fed76f6f-31c3-4ed8-94a2-4fa969e6c8ed")
 		(transform
-			(translate 100 34.35)
+			(translate 100.85 36.25)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Derived from KiCad Connector_Wire:SolderWirePad_1x01_SMD_1x2mm, two hand-solder pads on 3.81 mm pitch, pad 1 positive")
 		(tags "battery solder wire SMD")
 		(property "Reference" "BT1"
-			(at 3.87 0.85 0)
+			(at 3.02 -1.05 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e3b31467-1e8b-4242-83ee-d811809744a9")
@@ -7405,7 +7405,7 @@
 			)
 		)
 		(property "Value" "BAT 3.7V"
-			(at 3.87 2.35 0)
+			(at 3.02 0.45 0)
 			(layer "F.Fab")
 			(uuid "05f5aab5-dca0-49ea-8f6b-85ad6ea6e22a")
 			(effects
@@ -7416,7 +7416,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 3.87 0.85 0)
+			(at 3.02 -1.05 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "edca9aed-a9dd-45a6-9e91-0b252c4523c3")
@@ -7427,7 +7427,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 3.87 0.85 0)
+			(at 3.02 -1.05 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c97cd282-8bde-49a0-866a-0b13af9a7927")
