@@ -16218,7 +16218,7 @@
 		(dnp no)
 		(uuid "46893980-564c-47b6-928f-8a4a8e148d05")
 		(property "Reference" "BT1"
-			(at 109.22 177.8 0)
+			(at 106.68 184.15 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16229,14 +16229,14 @@
 			)
 		)
 		(property "Value" "BAT 3.7V"
-			(at 110.49 177.8 0)
+			(at 106.68 186.69 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left bottom)
+				(justify right bottom)
 			)
 		)
 		(property "Footprint" "wifi-uart:BatteryPads_SolderWire-0.25sqmm_1x02_P4.2mm_D0.85mm"
@@ -17322,7 +17322,7 @@
 			)
 		)
 		(property "Value" "TA-3525-A1"
-			(at 133.35 170.18 0)
+			(at 133.35 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18345,7 +18345,7 @@
 		(dnp no)
 		(uuid "66c8d9e1-21b0-4f80-9bbc-5345502d6857")
 		(property "Reference" "Q5"
-			(at 116.84 177.8 0)
+			(at 121.92 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18355,7 +18355,7 @@
 			)
 		)
 		(property "Value" "SI2305"
-			(at 116.84 177.8 0)
+			(at 121.92 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28140,7 +28140,7 @@
 		(dnp no)
 		(uuid "f1a12e01-e280-4666-8b58-6beba0001937")
 		(property "Reference" "R39"
-			(at 116.84 157.48 0)
+			(at 121.92 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28150,7 +28150,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 116.84 157.48 0)
+			(at 121.92 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
