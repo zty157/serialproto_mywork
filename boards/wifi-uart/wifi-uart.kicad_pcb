@@ -4377,6 +4377,19 @@
 				)
 			)
 		)
+		(property "MPN" "RCLAMP0522P-TP"
+			(at 0.3375 1.12 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f65cb54b-cbc4-4b15-8f91-2ab453cf8d92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC Part" "C2937020"
 			(at 0.3375 1.12 90)
 			(unlocked yes)
@@ -4421,6 +4434,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f017cd1f-bddb-4a15-8efe-cf740d5ab42f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Two-line USB ESD array, flow-through: 1+6 I/O1, 2+5 I/O2, 3+4 GND"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9854a396-b094-422c-b4e0-1b5aaef34c69")
 			(effects
 				(font
 					(size 1 1)
@@ -8607,14 +8632,14 @@
 		(layer "B.Cu")
 		(uuid "1e749f94-cce5-4704-a11c-3b703289511f")
 		(transform
-			(translate 96.05 21.66)
+			(translate 96.05 21.67)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW2"
-			(at -0.165 3.165 180)
+			(at -0.165 3.155 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "8c8434cd-5da2-48f1-b222-f2b3524ae52f")
@@ -8627,7 +8652,7 @@
 			)
 		)
 		(property "Value" "UP"
-			(at -0.165 -1.735 180)
+			(at -0.165 -1.745 180)
 			(layer "B.Fab")
 			(uuid "8ccbc29a-b524-43be-9fef-5d895d3e8952")
 			(effects
@@ -8639,7 +8664,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.165 0.565 180)
+			(at -0.165 0.555 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b1897f4f-6a13-49b5-9f15-7a752aa03ecf")
@@ -8651,7 +8676,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.165 0.565 180)
+			(at -0.165 0.555 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "65399079-f32f-4e91-a5d3-3a0535c75f28")
@@ -8667,7 +8692,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c9c10cf8-a4e4-404e-9304-ce814a9bab62")
+			(uuid "af2da77a-5a19-41ce-a7db-237fbe7991f9")
 			(effects
 				(font
 					(size 1 1)
@@ -8681,7 +8706,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3821b432-6424-409b-9b33-897e0f4c1d15")
+			(uuid "ea18526c-7dad-4c6b-b45b-65fdbd4c5a2a")
 			(effects
 				(font
 					(size 1 1)
@@ -8695,7 +8720,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8cfeb01d-a4bb-4b05-a9b5-ec9e54832af8")
+			(uuid "22388e38-bf4f-4de1-9248-3f5793301a88")
 			(effects
 				(font
 					(size 1 1)
@@ -9001,14 +9026,14 @@
 		(layer "B.Cu")
 		(uuid "21403979-e4f3-4799-ad4a-1f3fb6922dc6")
 		(transform
-			(translate 108.45 21.66)
+			(translate 108.45 21.67)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW5"
-			(at -0.23 0.565 0)
+			(at -0.23 0.555 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "61f34bc4-c6a3-417c-bc89-bce544822928")
@@ -9021,7 +9046,7 @@
 			)
 		)
 		(property "Value" "RST"
-			(at -0.23 -0.935 0)
+			(at -0.23 -0.945 0)
 			(layer "B.Fab")
 			(uuid "c80c2983-2111-403e-b09e-e0f04ef11aa5")
 			(effects
@@ -9033,7 +9058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.23 0.565 0)
+			(at -0.23 0.555 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f266a319-f30c-4e24-a815-31702cbab854")
@@ -9045,7 +9070,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.23 0.565 0)
+			(at -0.23 0.555 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "51e04d27-988c-49a5-ab36-edccb2c875e2")
@@ -9061,7 +9086,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2c32731e-d45a-4e65-a19c-bc60ecbc4440")
+			(uuid "40c21418-4ebb-4b75-b50a-c7a35d2d9499")
 			(effects
 				(font
 					(size 1 1)
@@ -9075,7 +9100,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "596b4303-e6a9-428a-a7b2-7d657bffc4a3")
+			(uuid "57037ee2-ab46-4f9d-8664-e992efd7c36c")
 			(effects
 				(font
 					(size 1 1)
@@ -9089,7 +9114,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "98c0d504-26d7-4f40-9533-8520b0f726dd")
+			(uuid "14bc6c45-fe88-4f52-8604-7a876a83daaa")
 			(effects
 				(font
 					(size 1 1)
@@ -11549,14 +11574,14 @@
 		(layer "B.Cu")
 		(uuid "3411564b-3c49-4e3d-b869-0004727c5695")
 		(transform
-			(translate 102.25 21.66)
+			(translate 102.25 21.67)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW1"
-			(at -0.015 3.165 180)
+			(at -0.015 3.155 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "db7ba0cd-6f07-4af2-802a-79a3d1dc7cbd")
@@ -11569,7 +11594,7 @@
 			)
 		)
 		(property "Value" "OK"
-			(at -0.015 -1.735 180)
+			(at -0.015 -1.745 180)
 			(layer "B.Fab")
 			(uuid "df3fa1b3-cf24-475f-be85-f5d989fada2d")
 			(effects
@@ -11581,7 +11606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.015 0.565 180)
+			(at -0.015 0.555 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "59038af0-540a-4278-a8ce-0d75648cbf00")
@@ -11593,7 +11618,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.015 0.565 180)
+			(at -0.015 0.555 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "bd540956-b117-493e-8d47-ab07de86c427")
@@ -11609,7 +11634,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "21e2c0ef-3622-47b6-b1b5-3f8d53448c89")
+			(uuid "d1e782ca-607d-4738-a30e-4b3bbf71e4e4")
 			(effects
 				(font
 					(size 1 1)
@@ -11623,7 +11648,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d879fbb4-95ee-4308-b72e-63c1d595ecf2")
+			(uuid "c6c60842-4f8f-4486-b53b-84d9ab35b94b")
 			(effects
 				(font
 					(size 1 1)
@@ -11637,7 +11662,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f20f1dda-4268-48f7-81c9-1fcf8c2fe8ea")
+			(uuid "51814a50-f0b1-4c64-b07d-d0ba1df65a13")
 			(effects
 				(font
 					(size 1 1)
@@ -13413,14 +13438,14 @@
 		(layer "B.Cu")
 		(uuid "4a6f1aa1-9d3e-4569-b1d8-619337f7798a")
 		(transform
-			(translate 96.05 39.07)
+			(translate 96.05 39.06)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW3"
-			(at 0.165 0.54 0)
+			(at 0.165 0.53 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "128ef2ba-b45e-4d66-b630-f0ecf0712a29")
@@ -13433,7 +13458,7 @@
 			)
 		)
 		(property "Value" "DN"
-			(at 0.165 2.04 0)
+			(at 0.165 2.03 0)
 			(layer "B.Fab")
 			(uuid "45074bd5-f6b2-4655-b122-cef57535738f")
 			(effects
@@ -13445,7 +13470,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0.165 0.54 0)
+			(at 0.165 0.53 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8acfb72b-f2bd-4eed-9e77-af22a5c97511")
@@ -13457,7 +13482,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0.165 0.54 0)
+			(at 0.165 0.53 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c9365522-ddc8-44b5-a758-c99aeffeeb1c")
@@ -13473,7 +13498,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "71b6607f-c025-4a51-9ba2-f01a8eb3b91b")
+			(uuid "068aedbc-cf08-442b-b45d-2152b1298b40")
 			(effects
 				(font
 					(size 1 1)
@@ -13487,7 +13512,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f63fcb0e-379d-4bdf-adb9-eee3d310b2cd")
+			(uuid "0c6245b1-527f-4e0c-8d90-05796ee17c39")
 			(effects
 				(font
 					(size 1 1)
@@ -13501,7 +13526,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d523bfc1-6f3f-425d-bb0b-f288a27ba9bc")
+			(uuid "e4b37980-355a-4df7-9b5d-b0711a49d8a3")
 			(effects
 				(font
 					(size 1 1)
@@ -21452,14 +21477,14 @@
 		(layer "B.Cu")
 		(uuid "b0aab50e-bdfb-42f4-b07d-59efde224406")
 		(transform
-			(translate 102.25 39.07)
+			(translate 102.25 39.06)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW4"
-			(at -0.366 0.54 0)
+			(at -0.366 0.53 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "d828eca5-c532-4f65-87b7-4e30449a4211")
@@ -21472,7 +21497,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at -0.366 2.04 0)
+			(at -0.366 2.03 0)
 			(layer "B.Fab")
 			(uuid "34f2c343-d63c-4f86-9128-2ed62e9aec2f")
 			(effects
@@ -21484,7 +21509,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.366 0.54 0)
+			(at -0.366 0.53 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a41fa377-7dbe-438f-af4b-5ac8fbd185a8")
@@ -21496,7 +21521,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.366 0.54 0)
+			(at -0.366 0.53 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b6f0139b-3335-4ef2-bde8-b2383860d565")
@@ -21512,7 +21537,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2aecd2e8-89bf-463b-b960-e7a258578164")
+			(uuid "18e75fad-0cf6-4479-a44a-86f1d57392ec")
 			(effects
 				(font
 					(size 1 1)
@@ -21526,7 +21551,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "558fb52a-ddd4-46d7-b161-8f8093415faf")
+			(uuid "505ff50d-58f0-4749-8c9d-2a2c1902912e")
 			(effects
 				(font
 					(size 1 1)
@@ -21540,7 +21565,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1a1fc29c-e8e9-4dde-b36e-8a9ff8c0b24f")
+			(uuid "79e8f096-e24d-49db-9b64-d575f3a07f00")
 			(effects
 				(font
 					(size 1 1)
