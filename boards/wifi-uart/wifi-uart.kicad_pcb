@@ -1405,14 +1405,15 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "620601af-bb88-41a6-b0c3-383b4bb44439")
+			(uuid "259d694b-3a48-407a-a4b3-fde607e87867")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1431,7 +1432,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f5e767e-019b-4e78-834d-1430d23ea527")
+			(uuid "6621d3cc-079b-4355-9cb1-22fbb006dc7c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1452,36 +1453,12 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2937020"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6621d3cc-079b-4355-9cb1-22fbb006dc7c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "TECH PUBLIC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3ef0fdeb-c547-4f32-bbdf-c240cdf19363")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "259d694b-3a48-407a-a4b3-fde607e87867")
 			(effects
 				(font
 					(size 1 1)
@@ -4377,14 +4354,15 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 0.05 0.35 90)
+		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0b3e378f-6101-4e85-ae67-479666594d42")
+			(uuid "e206c845-380f-478a-8423-aced1aca4d87")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4404,7 +4382,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f75c1fd-9561-468b-be64-1ed3978ad009")
+			(uuid "9a54270e-0a37-4c88-8e74-f89011fb010a")
 			(effects
 				(font
 					(size 1 1)
@@ -4418,19 +4396,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f8bf589-1b50-4d4e-8e0c-d61fab53d19e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C2937020"
-			(at 0.3375 1.12 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a54270e-0a37-4c88-8e74-f89011fb010a")
 			(effects
 				(font
 					(size 1 1)
@@ -4456,18 +4421,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f017cd1f-bddb-4a15-8efe-cf740d5ab42f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e206c845-380f-478a-8423-aced1aca4d87")
 			(effects
 				(font
 					(size 1 1)
