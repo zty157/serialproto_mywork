@@ -16698,14 +16698,14 @@
 		(layer "B.Cu")
 		(uuid "753b4857-dab0-4009-a41d-f1e4edf7e4eb")
 		(transform
-			(translate 113.95 27.45)
+			(translate 114 27.45)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -2.51 -1.89 270)
+			(at -2.51 -1.84 270)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "ab382e88-1618-430b-aa17-705ecc7fedbd")
@@ -16718,7 +16718,7 @@
 			)
 		)
 		(property "Value" "8.2k"
-			(at -4.01 -1.89 270)
+			(at -4.01 -1.84 270)
 			(layer "B.Fab")
 			(uuid "ea37642e-5163-43c6-87eb-8c3a101e3af6")
 			(effects
@@ -16730,7 +16730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -2.51 -1.89 270)
+			(at -2.51 -1.84 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "db6901c0-8b3a-40c5-a4be-755d962b4070")
@@ -16742,7 +16742,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -2.51 -1.89 270)
+			(at -2.51 -1.84 270)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d0ef2e2d-ee6c-4b2e-ad48-60336dad6925")
@@ -16758,7 +16758,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d07d962e-e56d-449e-908a-69a567eb00da")
+			(uuid "60822776-4ad9-43cb-835b-432712c2ce61")
 			(effects
 				(font
 					(size 1 1)
@@ -16771,7 +16771,7 @@
 			(at 0 0 270)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "61c41d0e-d5c4-4e52-b9de-2eeeeb450557")
+			(uuid "3cfd8cfa-3232-4d28-96e6-5ec265a635e6")
 			(effects
 				(font
 					(size 1 1)
@@ -16785,7 +16785,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "add5648a-1a57-481f-8dd6-4b71c356ccb5")
+			(uuid "60977d4c-15a3-4596-8e50-8ff2a8307075")
 			(effects
 				(font
 					(size 1 1)
@@ -16799,7 +16799,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "905e4756-4fbb-48a1-8173-d071e0d90143")
+			(uuid "0a9245bc-3020-4126-9b55-993c4484f44f")
 			(effects
 				(font
 					(size 1 1)
@@ -20416,14 +20416,14 @@
 		(layer "B.Cu")
 		(uuid "9ef8bc72-ade1-446e-bae5-1f4f87219126")
 		(transform
-			(translate 109.45 27.69)
+			(translate 109.64 27.69)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Diode SMA (DO-214AC)")
 		(tags "Diode SMA (DO-214AC)")
 		(property "Reference" "D1"
-			(at -0.32 0 0)
+			(at -0.13 0 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "7f6030a6-a910-4e24-8339-426e726e01cb")
@@ -20436,7 +20436,7 @@
 			)
 		)
 		(property "Value" "SS24"
-			(at -0.32 1.5 0)
+			(at -0.13 1.5 0)
 			(layer "B.Fab")
 			(uuid "6f278e50-1a87-429a-bef0-0701a4741d77")
 			(effects
@@ -20448,7 +20448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -0.32 0 0)
+			(at -0.13 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -20462,7 +20462,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -0.32 0 0)
+			(at -0.13 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
@@ -20480,7 +20480,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b7605d09-376c-41c9-85e6-4be6a55caf61")
+			(uuid "456e829d-607c-4b19-a204-7ac78320c041")
 			(effects
 				(font
 					(size 1 1)
@@ -20494,7 +20494,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a039a0e6-7c3d-4e24-a3dd-c0542befd12f")
+			(uuid "98cd9a9e-2328-4584-ab96-b40fda11ea35")
 			(effects
 				(font
 					(size 1 1)
@@ -20508,7 +20508,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7e90cdc1-a1f7-4e63-b2f4-0c5b7a046791")
+			(uuid "c440e1cb-bc45-449e-a6a8-57839c760266")
 			(effects
 				(font
 					(size 1 1)
