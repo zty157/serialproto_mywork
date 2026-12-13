@@ -8141,6 +8141,10 @@
 		(uuid "02b471c9-8083-405a-b5f2-1d23a4352942")
 	)
 	(no_connect
+		(at 138.43 162.56)
+		(uuid "52c1eeb6-6272-43f3-81dc-744c6d126ac3")
+	)
+	(no_connect
 		(at 40.64 63.5)
 		(uuid "65db2671-c235-4940-8cf4-d3e4326cd5aa")
 	)
@@ -17365,18 +17369,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yuandi"
 			(at 133.35 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "SupplierCode" "C514018"
 			(at 133.35 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "251d9ff9-0fbb-4922-840b-4fc9646b6b3c")
@@ -18383,6 +18402,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "b95bde2b-093a-42f2-894d-34f498011874")
@@ -28173,6 +28197,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e8c038db-5cdf-406a-b2e2-aa4e82c087c0")
