@@ -150,6 +150,146 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "GND_2"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol: net GND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.203)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.905) (xy 0.762 -1.905)
+					)
+					(stroke
+						(width 0.203)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -2.54) (xy 0.254 -2.54)
+					)
+					(stroke
+						(width 0.203)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.203)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_2_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Q_PMOS_GSD_1"
 			(pin_names
 				(offset 0)
@@ -7685,6 +7825,12 @@
 		(uuid "4db74a39-adaa-4c02-8a28-92ca78649764")
 	)
 	(junction
+		(at 209.55 201.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ecc71a0-4670-4a81-a816-b3de3cdcdedb")
+	)
+	(junction
 		(at 45.72 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8156,6 +8302,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 190.5) (xy 198.12 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05afb232-a3fa-4688-b670-87992cb65ab8")
+	)
+	(wire
+		(pts
 			(xy 104.14 180.34) (xy 104.14 177.8)
 		)
 		(stroke
@@ -8273,6 +8429,16 @@
 			(type default)
 		)
 		(uuid "122d344f-5e48-4de5-91cc-14bfd26c67e6")
+	)
+	(wire
+		(pts
+			(xy 223.52 167.64) (xy 223.52 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1255a0e7-8af1-40fe-889d-dcdd89413b18")
 	)
 	(wire
 		(pts
@@ -8403,6 +8569,16 @@
 			(type default)
 		)
 		(uuid "1f8c769b-2b09-4787-997a-2a131b3a7c38")
+	)
+	(wire
+		(pts
+			(xy 209.55 201.93) (xy 209.55 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fb38089-6add-40f2-aab7-3bdaa3876ef5")
 	)
 	(wire
 		(pts
@@ -8563,6 +8739,16 @@
 			(type default)
 		)
 		(uuid "2acaf2b2-a9a6-4702-9150-92f1c92494f5")
+	)
+	(wire
+		(pts
+			(xy 207.01 201.93) (xy 209.55 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b073fe0-ae22-4d41-be02-0b913bfa7897")
 	)
 	(wire
 		(pts
@@ -9436,6 +9622,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 181.61) (xy 207.01 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f6a49d5-b4b6-4e3c-af3f-2fd10caa745e")
+	)
+	(wire
+		(pts
 			(xy 335.28 36.83) (xy 347.98 36.83)
 		)
 		(stroke
@@ -10096,6 +10292,26 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 172.72) (xy 223.52 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a02a2dd2-3be8-4ccd-b945-5c61124879d2")
+	)
+	(wire
+		(pts
+			(xy 215.9 167.64) (xy 223.52 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0373d76-9e36-4952-9a52-9c0d029c1c25")
+	)
+	(wire
+		(pts
 			(xy 40.64 22.86) (xy 43.18 22.86)
 		)
 		(stroke
@@ -10183,6 +10399,16 @@
 			(type default)
 		)
 		(uuid "a7d4b594-b826-4d9d-a9a2-71cec704f562")
+	)
+	(wire
+		(pts
+			(xy 212.09 201.93) (xy 209.55 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8546e98-b2d9-454d-8a3c-ea431b8afd29")
 	)
 	(wire
 		(pts
@@ -10826,6 +11052,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 185.42) (xy 198.12 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de662702-92ad-4d11-84f7-e2fdcc94ee98")
+	)
+	(wire
+		(pts
 			(xy 45.72 111.76) (xy 58.42 111.76)
 		)
 		(stroke
@@ -10906,6 +11142,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 181.61) (xy 207.01 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e24246-0dad-43c9-9d87-93c03d377544")
+	)
+	(wire
+		(pts
 			(xy 367.03 203.2) (xy 368.3 203.2)
 		)
 		(stroke
@@ -10943,6 +11189,16 @@
 			(type default)
 		)
 		(uuid "e7b12736-1324-40a6-a79c-754baf21d411")
+	)
+	(wire
+		(pts
+			(xy 198.12 167.64) (xy 198.12 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e848bbc4-bd96-45b7-bdb6-8f45aa630ac5")
 	)
 	(wire
 		(pts
@@ -11195,6 +11451,16 @@
 		)
 		(uuid "05626fab-2103-4723-a1d7-ba3d0d512ed9")
 	)
+	(label "RX"
+		(at 218.44 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "058543cc-e0ee-4384-affa-657646aa4ac2")
+	)
 	(label "VBAT_SW"
 		(at 241.3 66.04 0)
 		(effects
@@ -11237,6 +11503,16 @@
 			(justify left bottom)
 		)
 		(uuid "1beb04f2-be29-4480-b682-e44b949fb423")
+	)
+	(label "TX"
+		(at 218.44 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1e399a9a-80d8-4c3e-aa32-f139e540315c")
 	)
 	(label "KEY_UP"
 		(at 336.55 203.2 180)
@@ -11468,6 +11744,16 @@
 		)
 		(uuid "7ca4f9cc-c05d-4af1-a7ef-091babf2f6f7")
 	)
+	(label "TX"
+		(at 181.61 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7cc1ca3c-4bed-428e-8b15-79712a7a1a0d")
+	)
 	(label "VBAT_SENSE"
 		(at 251.46 127 0)
 		(effects
@@ -11542,6 +11828,26 @@
 			(justify right bottom)
 		)
 		(uuid "a7667524-86a9-4e28-a9a6-0578ecb962c5")
+	)
+	(label "RX"
+		(at 195.58 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a892e7da-ec45-4e3b-bd80-2be8c30f5b77")
+	)
+	(label "RX"
+		(at 181.61 194.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8d72fde-8d4b-4f0a-8c4e-b6cfd3043aac")
 	)
 	(label "I2C_SDA"
 		(at 241.3 91.44 0)
@@ -11618,6 +11924,16 @@
 			(justify right bottom)
 		)
 		(uuid "bfd3aadc-f791-4d61-90ac-b446d2cd21ee")
+	)
+	(label "TX"
+		(at 195.58 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c05588ed-7eeb-43d1-956e-c4e68da36584")
 	)
 	(label "USB_DM"
 		(at 190.5 50.8 180)
@@ -23079,6 +23395,84 @@
 			(project "wifi-uart"
 				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
 					(reference "#PWR002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_2")
+		(lib_id "power:GND")
+		(at 209.55 201.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1499abe-8bc1-4330-8d64-dea0faa48058")
+		(property "Reference" "#PWR053"
+			(at 209.55 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol: net GND"
+			(at 209.55 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93f834f2-125d-4352-a290-6e7c6fd84c81")
+		)
+		(instances
+			(project "wifi-uart"
+				(path "/e021d707-3854-4c38-b4c9-2ab941203894"
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
