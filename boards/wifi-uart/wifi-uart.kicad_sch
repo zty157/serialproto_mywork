@@ -9116,16 +9116,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 181.61) (xy 207.01 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e7cc041-b7c5-44ce-b5b5-76e2f8c64cff")
-	)
-	(wire
-		(pts
 			(xy 76.2 160.02) (xy 82.55 160.02)
 		)
 		(stroke
@@ -23327,7 +23317,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 207.01 184.15 0)
+		(at 207.01 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23337,7 +23327,7 @@
 		(dnp no)
 		(uuid "b1499abe-8bc1-4330-8d64-dea0faa48058")
 		(property "Reference" "#PWR053"
-			(at 207.01 187.96 0)
+			(at 207.01 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23348,7 +23338,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 187.96 0)
+			(at 207.01 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23358,7 +23348,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 184.15 0)
+			(at 207.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23369,7 +23359,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 184.15 0)
+			(at 207.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23380,7 +23370,7 @@
 			)
 		)
 		(property "Description" "Power symbol: net GND"
-			(at 207.01 184.15 0)
+			(at 207.01 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
