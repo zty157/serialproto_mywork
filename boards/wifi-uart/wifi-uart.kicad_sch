@@ -11721,7 +11721,7 @@
 		(uuid "900226f6-da4b-46b0-84d0-462c8cff88f0")
 	)
 	(label "DP"
-		(at 95.25 50.8 180)
+		(at 97.79 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11968,7 +11968,7 @@
 		(uuid "eb26bf9b-7973-40dc-8ca9-21679b143212")
 	)
 	(label "DM"
-		(at 95.25 55.88 180)
+		(at 97.79 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12481,7 +12481,7 @@
 		(dnp no)
 		(uuid "064bb5a0-d57e-43ff-a20c-12d5add48aa8")
 		(property "Reference" "D8"
-			(at 207.01 162.56 0)
+			(at 207.01 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12491,7 +12491,7 @@
 			)
 		)
 		(property "Value" "RCLAMP0522P-TP"
-			(at 207.01 184.15 0)
+			(at 207.01 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23348,7 +23348,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 190.5 0)
+			(at 207.01 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
