@@ -831,57 +831,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7364b96a-a52c-4f95-831c-7fb570c71552")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C23345"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8b5bd9d2-ee39-4c6e-9a00-2d634901cd07")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "edafdfe9-200e-4e2b-b115-a63a18d12906")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF220JT5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
 			(uuid "3a52242b-1e38-49bf-9767-6705f84d6138")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "346b831a-0149-4993-a35c-3e708bca7a63")
 			(effects
 				(font
 					(size 1 1)
@@ -895,6 +845,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "82ee272e-4cee-4dfe-9969-fb806c8e8f0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "346b831a-0149-4993-a35c-3e708bca7a63")
 			(effects
 				(font
 					(size 1 1)
@@ -1271,57 +1233,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5f3bbbaa-e626-412b-a308-c7d2924c2097")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C21190"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd1b812a-36ca-4748-950c-4f1197363767")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "edc0b464-f9a7-4bad-b132-f63c11dc3773")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
 			(uuid "d0da901a-adbf-4d3d-ac7b-bdb816e975e9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "39818599-71c2-4ce0-b8ab-5c518ff5d1f8")
 			(effects
 				(font
 					(size 1 1)
@@ -1335,6 +1247,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b80d7b5c-7875-46ba-a472-acd100d14253")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "39818599-71c2-4ce0-b8ab-5c518ff5d1f8")
 			(effects
 				(font
 					(size 1 1)
@@ -1503,24 +1427,11 @@
 				)
 			)
 		)
-		(property "MPN" "RCLAMP0522P-TP"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "46f575c5-8c2e-4530-a15e-2db12cac5cec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC Part" "C2937020"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a32ca649-3342-4a6f-98ff-190660665cef")
+			(uuid "6f5e767e-019b-4e78-834d-1430d23ea527")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1559,6 +1470,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3ef0fdeb-c547-4f32-bbdf-c240cdf19363")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "259d694b-3a48-407a-a4b3-fde607e87867")
 			(effects
 				(font
 					(size 1 1)
@@ -2448,57 +2371,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f66908ad-197b-4dc3-9969-fcbcf6e9f55e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C21190"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bc885e5e-7c99-4dda-a389-ceab0ad4b649")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3667b977-2b13-46d7-8304-4b455e191ec5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF1001T5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
 			(uuid "5ad03e5f-033a-45f6-9c42-9f6cf92668d0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c78df771-243a-4905-af5b-a4993dbd97ed")
 			(effects
 				(font
 					(size 1 1)
@@ -2512,6 +2385,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "effec076-be39-462c-946f-421024b092a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c78df771-243a-4905-af5b-a4993dbd97ed")
 			(effects
 				(font
 					(size 1 1)
@@ -3352,31 +3237,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KH-TYPE-C-16P"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2459e579-f5e6-4c35-a17b-eeffb4f10a47")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C709357"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "186615ec-0ef3-4835-b50e-b8a2ba9238ad")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -4539,63 +4399,12 @@
 				)
 			)
 		)
-		(property "MPN" "RCLAMP0522P-TP"
-			(at 0.3375 1.12 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4b59e27f-0a9c-413e-89a1-e421ce83a95c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC Part" "C2937020"
 			(at 0.3375 1.12 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "910adaa9-0260-4fd2-9763-87992ba76693")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "RCLAMP0522P-TP"
-			(at 0.3375 1.12 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "de14bbf3-2842-4908-b323-f380719adca1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C2937020"
-			(at 0.3375 1.12 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3fd326a-2f4a-4dc8-a680-1a92cdf3945c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "fcbc12f9-71f2-43e3-86e3-fa7e7a00a935")
+			(uuid "2f75c1fd-9561-468b-be64-1ed3978ad009")
 			(effects
 				(font
 					(size 1 1)
@@ -4616,18 +4425,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0.3375 1.12 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f141e7d4-b0e6-4a23-98c1-42af47d5029f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "LCSC Part" "C2937020"
 			(at 0.3375 1.12 90)
 			(unlocked yes)
@@ -4641,12 +4438,36 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "package/gullwing"
+			(at 0.3375 1.12 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f141e7d4-b0e6-4a23-98c1-42af47d5029f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "Manufacturer" "TECH PUBLIC"
 			(at 0.3375 1.12 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f017cd1f-bddb-4a15-8efe-cf740d5ab42f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.techpublic.com/storage/pdf/20230506/TDhBvnVFykcmEjRF.pdf"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e206c845-380f-478a-8423-aced1aca4d87")
 			(effects
 				(font
 					(size 1 1)
@@ -5350,57 +5171,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1dd7cebb-6761-4c45-ac99-2d0f4b9fde2d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C23345"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "56aeb4bd-1824-448f-a8db-031f625881c1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "414cb570-1171-49d8-b4a9-e67886cb1035")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "0603WAF220JT5E"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
 			(uuid "28b33c7c-ea5f-4472-8dde-a364936dbbe7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "363a3d6e-87c9-43a2-ac76-25f3119ec377")
 			(effects
 				(font
 					(size 1 1)
@@ -5414,6 +5185,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dd616d7d-832a-4f6f-8b11-ae25f209af7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "363a3d6e-87c9-43a2-ac76-25f3119ec377")
 			(effects
 				(font
 					(size 1 1)
@@ -7848,61 +7631,11 @@
 			)
 		)
 		(property "MPN" "19-213/R6C-AP1Q2B/5T"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2fbdbc8d-da37-4139-be35-127fa0ad1311")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C2984264"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef1f3f67-4356-478e-a9c0-6f747d5ca756")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 1.575 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5307b850-9e5b-4ed6-a5d6-4a72b87aa8ee")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "19-213/R6C-AP1Q2B/5T"
 			(at 1.575 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1cd40195-dc2d-4671-8d1a-a50f7a1a26fd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 1.575 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "82db0fcd-c046-41a3-a0f3-17758150feec")
 			(effects
 				(font
 					(size 1 1)
@@ -7916,6 +7649,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c6b4c9b-93dc-4ea7-84f9-decb715b87dc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 1.575 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "82db0fcd-c046-41a3-a0f3-17758150feec")
 			(effects
 				(font
 					(size 1 1)
@@ -8909,14 +8654,14 @@
 		(layer "B.Cu")
 		(uuid "1e749f94-cce5-4704-a11c-3b703289511f")
 		(transform
-			(translate 95.885 22.225)
+			(translate 96.05 21.66)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW2"
-			(at 0 2.6 180)
+			(at -0.165 3.165 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "8c8434cd-5da2-48f1-b222-f2b3524ae52f")
@@ -8929,7 +8674,7 @@
 			)
 		)
 		(property "Value" "UP"
-			(at 0 -2.3 180)
+			(at -0.165 -1.735 180)
 			(layer "B.Fab")
 			(uuid "8ccbc29a-b524-43be-9fef-5d895d3e8952")
 			(effects
@@ -8941,7 +8686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at -0.165 0.565 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b1897f4f-6a13-49b5-9f15-7a752aa03ecf")
@@ -8953,7 +8698,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at -0.165 0.565 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "65399079-f32f-4e91-a5d3-3a0535c75f28")
@@ -8969,7 +8714,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4a8fa2be-5eb1-4448-a10a-7009c25d5883")
+			(uuid "c9c10cf8-a4e4-404e-9304-ce814a9bab62")
 			(effects
 				(font
 					(size 1 1)
@@ -8983,7 +8728,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e13d46ee-a00b-4b65-905e-70fb12f7e327")
+			(uuid "3821b432-6424-409b-9b33-897e0f4c1d15")
 			(effects
 				(font
 					(size 1 1)
@@ -8997,7 +8742,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bea5301f-1813-453e-81bc-9e0d10870673")
+			(uuid "8cfeb01d-a4bb-4b05-a9b5-ec9e54832af8")
 			(effects
 				(font
 					(size 1 1)
@@ -9303,14 +9048,14 @@
 		(layer "B.Cu")
 		(uuid "21403979-e4f3-4799-ad4a-1f3fb6922dc6")
 		(transform
-			(translate 108.22 22.225)
+			(translate 108.45 21.66)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW5"
-			(at 0 0 0)
+			(at -0.23 0.565 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "61f34bc4-c6a3-417c-bc89-bce544822928")
@@ -9323,7 +9068,7 @@
 			)
 		)
 		(property "Value" "RST"
-			(at 0 -1.5 0)
+			(at -0.23 -0.935 0)
 			(layer "B.Fab")
 			(uuid "c80c2983-2111-403e-b09e-e0f04ef11aa5")
 			(effects
@@ -9335,7 +9080,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -0.23 0.565 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f266a319-f30c-4e24-a815-31702cbab854")
@@ -9347,7 +9092,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at -0.23 0.565 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "51e04d27-988c-49a5-ab36-edccb2c875e2")
@@ -9363,7 +9108,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6ccb0f0d-9249-4ff6-a127-103c70c47782")
+			(uuid "2c32731e-d45a-4e65-a19c-bc60ecbc4440")
 			(effects
 				(font
 					(size 1 1)
@@ -9377,7 +9122,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8efb98d8-06f5-4c57-8d11-fbff10a3e0d2")
+			(uuid "596b4303-e6a9-428a-a7b2-7d657bffc4a3")
 			(effects
 				(font
 					(size 1 1)
@@ -9391,7 +9136,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "df2e3bad-d9e7-43fc-95d5-e27c29b96da9")
+			(uuid "98c0d504-26d7-4f40-9533-8520b0f726dd")
 			(effects
 				(font
 					(size 1 1)
@@ -10818,33 +10563,6 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "44d7fbd4-e34e-4b2b-a432-e1f4b8f7230b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "PH2.0-4PWT"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "aadc554c-642a-4a52-a87b-8a95f09a0801")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part" "C52037424"
-			(at 0 0 90)
-			(layer "B.Fab")
-			(hide yes)
 			(uuid "2bf06ac3-eea8-49b3-85a7-b9503fe3edd9")
 			(effects
 				(font
@@ -11878,14 +11596,14 @@
 		(layer "B.Cu")
 		(uuid "3411564b-3c49-4e3d-b869-0004727c5695")
 		(transform
-			(translate 102.235 22.225)
+			(translate 102.25 21.66)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW1"
-			(at 0 2.6 180)
+			(at -0.015 3.165 180)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "db7ba0cd-6f07-4af2-802a-79a3d1dc7cbd")
@@ -11898,7 +11616,7 @@
 			)
 		)
 		(property "Value" "OK"
-			(at 0 -2.3 180)
+			(at -0.015 -1.735 180)
 			(layer "B.Fab")
 			(uuid "df3fa1b3-cf24-475f-be85-f5d989fada2d")
 			(effects
@@ -11910,7 +11628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at -0.015 0.565 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "59038af0-540a-4278-a8ce-0d75648cbf00")
@@ -11922,7 +11640,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at -0.015 0.565 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "bd540956-b117-493e-8d47-ab07de86c427")
@@ -11938,7 +11656,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2205255f-a705-481e-8860-858bbad95fc5")
+			(uuid "21e2c0ef-3622-47b6-b1b5-3f8d53448c89")
 			(effects
 				(font
 					(size 1 1)
@@ -11952,7 +11670,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c939455c-c027-4589-8f60-54e5a207e42e")
+			(uuid "d879fbb4-95ee-4308-b72e-63c1d595ecf2")
 			(effects
 				(font
 					(size 1 1)
@@ -11966,7 +11684,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e7563446-79ae-421b-b277-ebbfa2f899aa")
+			(uuid "f20f1dda-4268-48f7-81c9-1fcf8c2fe8ea")
 			(effects
 				(font
 					(size 1 1)
@@ -13742,14 +13460,14 @@
 		(layer "B.Cu")
 		(uuid "4a6f1aa1-9d3e-4569-b1d8-619337f7798a")
 		(transform
-			(translate 95.885 38.53)
+			(translate 96.05 39.07)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW3"
-			(at 0 0 0)
+			(at 0.165 0.54 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "128ef2ba-b45e-4d66-b630-f0ecf0712a29")
@@ -13762,7 +13480,7 @@
 			)
 		)
 		(property "Value" "DN"
-			(at 0 1.5 0)
+			(at 0.165 2.04 0)
 			(layer "B.Fab")
 			(uuid "45074bd5-f6b2-4655-b122-cef57535738f")
 			(effects
@@ -13774,7 +13492,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0.165 0.54 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8acfb72b-f2bd-4eed-9e77-af22a5c97511")
@@ -13786,7 +13504,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0.165 0.54 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c9365522-ddc8-44b5-a758-c99aeffeeb1c")
@@ -13802,7 +13520,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "07bf1ea7-1ab1-49a8-bf82-113817158b26")
+			(uuid "71b6607f-c025-4a51-9ba2-f01a8eb3b91b")
 			(effects
 				(font
 					(size 1 1)
@@ -13816,7 +13534,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "43876eb9-2bb2-46ce-9d29-cebb38051e3a")
+			(uuid "f63fcb0e-379d-4bdf-adb9-eee3d310b2cd")
 			(effects
 				(font
 					(size 1 1)
@@ -13830,7 +13548,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "4cf23168-b7c6-4442-b116-00662d6a3366")
+			(uuid "d523bfc1-6f3f-425d-bb0b-f288a27ba9bc")
 			(effects
 				(font
 					(size 1 1)
@@ -19046,61 +18764,11 @@
 			)
 		)
 		(property "MPN" "19-213/R6C-AP1Q2B/5T"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "714233da-04be-4ffa-8026-f2e0a6a94b7f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC Part" "C2984264"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c3c92a7d-dc09-493e-b9a7-4cad4a410d3e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 1.575 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2456b7a8-1a13-4581-b3f7-3caa6386d9be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "19-213/R6C-AP1Q2B/5T"
 			(at 1.575 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9a2229e0-fe44-4afb-b34f-48f0263ea538")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 1.575 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5edcd9d3-c901-4da8-8c2a-d15156aff4a6")
 			(effects
 				(font
 					(size 1 1)
@@ -19114,6 +18782,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f9758a7-dc7d-4604-b402-d23c34c22730")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 1.575 0 180)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5edcd9d3-c901-4da8-8c2a-d15156aff4a6")
 			(effects
 				(font
 					(size 1 1)
@@ -21622,10 +21302,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
+			(at 1.575 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "e0b568bb-68f4-4e69-adb0-6bfaf465beb7")
+			(uuid "bf7a0788-a3c4-450b-88d6-fe9c3543167b")
 			(effects
 				(font
 					(size 1 1)
@@ -21639,18 +21319,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "16287b28-901f-4531-8b65-4f9d63095519")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 1.575 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bf7a0788-a3c4-450b-88d6-fe9c3543167b")
 			(effects
 				(font
 					(size 1 1)
@@ -21831,14 +21499,14 @@
 		(layer "B.Cu")
 		(uuid "b0aab50e-bdfb-42f4-b07d-59efde224406")
 		(transform
-			(translate 102.616 38.53)
+			(translate 102.25 39.07)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW4"
-			(at 0 0 0)
+			(at -0.366 0.54 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "d828eca5-c532-4f65-87b7-4e30449a4211")
@@ -21851,7 +21519,7 @@
 			)
 		)
 		(property "Value" "BOOT"
-			(at 0 1.5 0)
+			(at -0.366 2.04 0)
 			(layer "B.Fab")
 			(uuid "34f2c343-d63c-4f86-9128-2ed62e9aec2f")
 			(effects
@@ -21863,7 +21531,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -0.366 0.54 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a41fa377-7dbe-438f-af4b-5ac8fbd185a8")
@@ -21875,7 +21543,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at -0.366 0.54 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b6f0139b-3335-4ef2-bde8-b2383860d565")
@@ -21891,7 +21559,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e2f13a18-2250-488b-aca2-87fae5dd10d7")
+			(uuid "2aecd2e8-89bf-463b-b960-e7a258578164")
 			(effects
 				(font
 					(size 1 1)
@@ -21905,7 +21573,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b2eec596-08d3-4c48-a200-60020482abd8")
+			(uuid "558fb52a-ddd4-46d7-b161-8f8093415faf")
 			(effects
 				(font
 					(size 1 1)
@@ -21919,7 +21587,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "88d33fdb-dc55-4f99-bf74-5ad5bd196b14")
+			(uuid "1a1fc29c-e8e9-4dde-b36e-8a9ff8c0b24f")
 			(effects
 				(font
 					(size 1 1)
@@ -24322,142 +23990,6 @@
 		(uuid "725e53a4-3102-45e1-a905-dccf12ba6c25")
 	)
 	(segment
-		(start 107.972 32.376)
-		(end 107.074 33.274)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U6-CMOD0)")
-		(uuid "5f3c988b-4f79-4dbc-8088-6150b9842a44")
-	)
-	(segment
-		(start 109.392 32.376)
-		(end 107.972 32.376)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(U6-CMOD0)")
-		(uuid "7cf8be1d-f0e8-4c67-9d70-1c5c08139a51")
-	)
-	(segment
-		(start 109.392 32.776)
-		(end 108.458 32.776)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J2-S1L)")
-		(uuid "37d3a0f7-aeaa-4413-bcd1-dce202b454c7")
-	)
-	(segment
-		(start 109.392 33.176)
-		(end 109.474 33.176)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(J2-S2L)")
-		(uuid "1b8d209b-4730-4cc4-93a4-7410506e4466")
-	)
-	(segment
-		(start 106.295 30.77943)
-		(end 106.295 29.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "03b20d88-c4c8-4cd4-938f-fc9f2377a64d")
-	)
-	(segment
-		(start 101.916404 31.25)
-		(end 102.995417 32.329013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "1200b207-1da6-4179-8480-83a539561e86")
-	)
-	(segment
-		(start 101.52 31.25)
-		(end 100.58 31.25)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "3d5266d0-802b-4c8a-92f0-f941e38d2fba")
-	)
-	(segment
-		(start 97.975404 31.484)
-		(end 97.745417 31.254013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "6d473bf2-89df-43ff-aace-c421bea928d2")
-	)
-	(segment
-		(start 100.346 31.484)
-		(end 98.7375 31.484)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "a77893f6-01b9-45a3-9112-ebc2eed7a297")
-	)
-	(segment
-		(start 97.96543 30.484)
-		(end 98.7375 30.484)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "c781ff75-03d4-4800-bbd1-0e12e0d4ffc5")
-	)
-	(segment
-		(start 97.745417 31.254013)
-		(end 97.745417 30.704013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "d7e49000-b8de-4c27-bf87-2d2e9bc46174")
-	)
-	(segment
-		(start 98.7375 31.484)
-		(end 97.975404 31.484)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "dbfba89e-e60d-48e9-9a77-d9eee79170c5")
-	)
-	(segment
-		(start 102.995417 32.329013)
-		(end 104.745417 32.329013)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "e80eca3b-a577-4b8b-ae8a-2deb0258fe6e")
-	)
-	(segment
-		(start 104.745417 32.329013)
-		(end 106.295 30.77943)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "ebc7ee40-1e6a-4d63-8011-42b1dfa42155")
-	)
-	(segment
-		(start 100.58 31.25)
-		(end 100.346 31.484)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "f2ab68cf-c45b-4a87-9778-d44aefd2474e")
-	)
-	(segment
-		(start 97.745417 30.704013)
-		(end 97.96543 30.484)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "f3135b3e-ae2c-4dfc-b724-0f1a6ccbc995")
-	)
-	(segment
-		(start 101.52 31.25)
-		(end 101.916404 31.25)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/DP")
-		(uuid "f9d11a0a-46a1-4c02-ba05-3378daa97021")
-	)
-	(segment
 		(start 103.515987 30.329013)
 		(end 106.295 27.55)
 		(width 0.2)
@@ -24586,70 +24118,6 @@
 		(uuid "f58764f2-b0b9-4ddc-a4c6-381b1f13fca3")
 	)
 	(segment
-		(start 103.48 26.195)
-		(end 103.48 24.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TX")
-		(uuid "0f7337ad-2c76-444a-b02d-7566f5366674")
-	)
-	(segment
-		(start 103.275 26.4)
-		(end 103.258906 26.416094)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TX")
-		(uuid "98438147-18ef-4c41-87d3-c54e995dace2")
-	)
-	(segment
-		(start 103.258906 26.416094)
-		(end 103.258906 29.585995)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TX")
-		(uuid "a32ba7cb-6ee1-4470-b0d5-7c123ef41e96")
-	)
-	(segment
-		(start 103.48 24.9)
-		(end 104.42 24.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TX")
-		(uuid "bd745a77-7ffb-469f-bfbc-b8a9351568cc")
-	)
-	(segment
-		(start 103.275 26.4)
-		(end 103.48 26.195)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/TX")
-		(uuid "d0efbf93-f7df-4437-bba9-acc81593e29b")
-	)
-	(via
-		(at 103.258906 29.585995)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/TX")
-		(uuid "00ccb587-481e-4ef3-a928-6610fb3d4a29")
-	)
-	(segment
-		(start 103.258906 29.585995)
-		(end 101.237901 31.607)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/TX")
-		(uuid "6c129c2c-a785-4f8f-9bd5-cd4471d78e35")
-	)
-	(segment
-		(start 101.237901 31.607)
-		(end 100.483 31.607)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/TX")
-		(uuid "d355937b-2914-4101-8476-917b8f908c4f")
-	)
-	(segment
 		(start 103.133906 24.460995)
 		(end 103.48 24.4)
 		(width 0.2)
@@ -24776,6 +24244,206 @@
 		(layer "B.Cu")
 		(net "/RX")
 		(uuid "e525b08f-99a6-4718-bd93-216a939fc886")
+	)
+	(segment
+		(start 106.295 30.77943)
+		(end 106.295 29.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "03b20d88-c4c8-4cd4-938f-fc9f2377a64d")
+	)
+	(segment
+		(start 101.916404 31.25)
+		(end 102.995417 32.329013)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "1200b207-1da6-4179-8480-83a539561e86")
+	)
+	(segment
+		(start 101.52 31.25)
+		(end 100.58 31.25)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "3d5266d0-802b-4c8a-92f0-f941e38d2fba")
+	)
+	(segment
+		(start 97.975404 31.484)
+		(end 97.745417 31.254013)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "6d473bf2-89df-43ff-aace-c421bea928d2")
+	)
+	(segment
+		(start 100.346 31.484)
+		(end 98.7375 31.484)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "a77893f6-01b9-45a3-9112-ebc2eed7a297")
+	)
+	(segment
+		(start 97.96543 30.484)
+		(end 98.7375 30.484)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "c781ff75-03d4-4800-bbd1-0e12e0d4ffc5")
+	)
+	(segment
+		(start 97.745417 31.254013)
+		(end 97.745417 30.704013)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "d7e49000-b8de-4c27-bf87-2d2e9bc46174")
+	)
+	(segment
+		(start 98.7375 31.484)
+		(end 97.975404 31.484)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "dbfba89e-e60d-48e9-9a77-d9eee79170c5")
+	)
+	(segment
+		(start 102.995417 32.329013)
+		(end 104.745417 32.329013)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "e80eca3b-a577-4b8b-ae8a-2deb0258fe6e")
+	)
+	(segment
+		(start 104.745417 32.329013)
+		(end 106.295 30.77943)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "ebc7ee40-1e6a-4d63-8011-42b1dfa42155")
+	)
+	(segment
+		(start 100.58 31.25)
+		(end 100.346 31.484)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "f2ab68cf-c45b-4a87-9778-d44aefd2474e")
+	)
+	(segment
+		(start 97.745417 30.704013)
+		(end 97.96543 30.484)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "f3135b3e-ae2c-4dfc-b724-0f1a6ccbc995")
+	)
+	(segment
+		(start 101.52 31.25)
+		(end 101.916404 31.25)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/DP")
+		(uuid "f9d11a0a-46a1-4c02-ba05-3378daa97021")
+	)
+	(segment
+		(start 103.48 26.195)
+		(end 103.48 24.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TX")
+		(uuid "0f7337ad-2c76-444a-b02d-7566f5366674")
+	)
+	(segment
+		(start 103.275 26.4)
+		(end 103.258906 26.416094)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TX")
+		(uuid "98438147-18ef-4c41-87d3-c54e995dace2")
+	)
+	(segment
+		(start 103.258906 26.416094)
+		(end 103.258906 29.585995)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TX")
+		(uuid "a32ba7cb-6ee1-4470-b0d5-7c123ef41e96")
+	)
+	(segment
+		(start 103.48 24.9)
+		(end 104.42 24.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TX")
+		(uuid "bd745a77-7ffb-469f-bfbc-b8a9351568cc")
+	)
+	(segment
+		(start 103.275 26.4)
+		(end 103.48 26.195)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/TX")
+		(uuid "d0efbf93-f7df-4437-bba9-acc81593e29b")
+	)
+	(via
+		(at 103.258906 29.585995)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/TX")
+		(uuid "00ccb587-481e-4ef3-a928-6610fb3d4a29")
+	)
+	(segment
+		(start 103.258906 29.585995)
+		(end 101.237901 31.607)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/TX")
+		(uuid "6c129c2c-a785-4f8f-9bd5-cd4471d78e35")
+	)
+	(segment
+		(start 101.237901 31.607)
+		(end 100.483 31.607)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/TX")
+		(uuid "d355937b-2914-4101-8476-917b8f908c4f")
+	)
+	(segment
+		(start 107.972 32.376)
+		(end 107.074 33.274)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U6-CMOD0)")
+		(uuid "5f3c988b-4f79-4dbc-8088-6150b9842a44")
+	)
+	(segment
+		(start 109.392 32.376)
+		(end 107.972 32.376)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(U6-CMOD0)")
+		(uuid "7cf8be1d-f0e8-4c67-9d70-1c5c08139a51")
+	)
+	(segment
+		(start 109.392 32.776)
+		(end 108.458 32.776)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J2-S1L)")
+		(uuid "37d3a0f7-aeaa-4413-bcd1-dce202b454c7")
+	)
+	(segment
+		(start 109.392 33.176)
+		(end 109.474 33.176)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(J2-S2L)")
+		(uuid "1b8d209b-4730-4cc4-93a4-7410506e4466")
 	)
 	(embedded_fonts no)
 )
