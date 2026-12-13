@@ -414,13 +414,13 @@
 		(layer "F.Cu")
 		(uuid "2601e1a1-bc9d-4c36-b430-d04fad25afd6")
 		(transform
-			(translate 4.825 1.525)
-			(rotate 0)
+			(translate 114.95 25.05)
+			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Yuandi TA-3525-A1 C514018, 2.50 mm pitch, actuator toward +Y")
 		(property "Reference" "SW6"
-			(at 0 -2.2 0)
+			(at 110.125 25.725 180)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "181a45eb-6812-4c1e-ad56-b6e6406d09f5")
@@ -432,7 +432,7 @@
 			)
 		)
 		(property "Value" "TA-3525-A1"
-			(at 0 8.3 0)
+			(at 110.125 15.225 180)
 			(layer "F.Fab")
 			(uuid "b6443b5d-e2b0-4525-8b19-096b26f76360")
 			(effects
@@ -443,7 +443,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 110.125 23.525 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4ff9aea-399e-4368-b839-2c217795b58e")
@@ -454,7 +454,7 @@
 			)
 		)
 		(property "Description" "Switch, single pole double throw"
-			(at 0 0 0)
+			(at 110.125 23.525 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5972a5e5-bd3f-4fae-9aaf-43ca520db252")
@@ -465,11 +465,11 @@
 			)
 		)
 		(property "MPN" "TA-3525-A1"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a1abd6ca-7020-48c6-af2b-f1b382cf9ceb")
+			(uuid "e23f57f0-af98-4368-bb62-d8edae166715")
 			(effects
 				(font
 					(size 1 1)
@@ -478,11 +478,11 @@
 			)
 		)
 		(property "Manufacturer" "Yuandi"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "854040a6-5497-4156-9910-17a13b5f290f")
+			(uuid "0b9f9680-649a-43b9-92a3-6c3919b32941")
 			(effects
 				(font
 					(size 1 1)
@@ -491,11 +491,11 @@
 			)
 		)
 		(property "SupplierCode" "C514018"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e61c43dd-c368-4cc8-9d64-22a525763078")
+			(uuid "3feb6a47-98ac-45bb-8886-c4b50d14f1d1")
 			(effects
 				(font
 					(size 1 1)
@@ -579,21 +579,21 @@
 			(uuid "a8d2aaa4-b8c4-4de5-be9e-efd0c3cf5cf4")
 		)
 		(pad "" np_thru_hole circle
-			(at -3.4 3.15)
+			(at -3.4 3.15 180)
 			(size 0.9 0.9)
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(uuid "c36112de-5b29-4996-8739-6a18ecce476e")
 		)
 		(pad "" np_thru_hole circle
-			(at 3.4 3.15)
+			(at 3.4 3.15 180)
 			(size 0.9 0.9)
 			(drill 0.9)
 			(layers "*.Cu" "*.Mask")
 			(uuid "ebb3e22e-946f-461d-9f26-7d321ba37993")
 		)
 		(pad "1" smd rect
-			(at -2.5 0)
+			(at -2.5 0 180)
 			(size 1.2 2.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(SW6-A-Pad1)")
@@ -602,7 +602,7 @@
 			(uuid "9013d8cb-335a-4cfa-9d52-3a3f0370a9c4")
 		)
 		(pad "2" smd rect
-			(at 0 0)
+			(at 0 0 180)
 			(size 1.2 2.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(Q5-G)")
@@ -611,7 +611,7 @@
 			(uuid "c6d634ec-203a-401a-a15e-dd3a10192d40")
 		)
 		(pad "3" smd rect
-			(at 2.5 0)
+			(at 2.5 0 180)
 			(size 1.2 2.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -2144,14 +2144,14 @@
 		(layer "F.Cu")
 		(uuid "752af214-743c-4167-9b86-fc5a64df05de")
 		(transform
-			(translate 1.955 11.425)
+			(translate 117.9 28.25)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q5"
-			(at 0 -2.4 0)
+			(at -115.945 -19.225 0)
 			(layer "F.SilkS")
 			(uuid "6472c133-7087-4778-9b70-813b9e51e8a9")
 			(effects
@@ -2162,7 +2162,7 @@
 			)
 		)
 		(property "Value" "SI2305"
-			(at 0 2.4 0)
+			(at -115.945 -14.425 0)
 			(layer "F.Fab")
 			(uuid "e11dbe43-45b8-4b7d-b3e1-54344725c552")
 			(effects
@@ -2173,7 +2173,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -115.945 -16.825 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f8174b6b-49ef-47b7-a755-1b1f76d7ee42")
@@ -2184,7 +2184,7 @@
 			)
 		)
 		(property "Description" "P-MOSFET transistor, gate/source/drain"
-			(at 0 0 0)
+			(at -115.945 -16.825 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fbbfc47-71cb-4370-9ab9-204c957b3c2f")
@@ -2198,7 +2198,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a2cd9e6f-0760-49f8-bc72-2f1e26208472")
+			(uuid "e425aa82-f622-4765-8373-4f5c52b10f64")
 			(effects
 				(font
 					(size 1 1)
@@ -2211,7 +2211,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "063fc2be-15d8-4992-b3e0-3f324639ae05")
+			(uuid "2dcb22ee-d18b-4e08-bb20-18d0a34fe0f3")
 			(effects
 				(font
 					(size 1 1)
@@ -7454,14 +7454,14 @@
 		(layer "F.Cu")
 		(uuid "e773b766-a461-4f96-a894-840af05e77b6")
 		(transform
-			(translate 6.415 10.455)
+			(translate 114.3 27.3)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R39"
-			(at 0 -1.43 0)
+			(at -107.885 -18.275 0)
 			(layer "F.SilkS")
 			(uuid "f294c200-1fcb-494b-a6ba-f803b29692b4")
 			(effects
@@ -7472,7 +7472,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 0 1.43 0)
+			(at -107.885 -15.415 0)
 			(layer "F.Fab")
 			(uuid "d7834a5b-97c9-498b-95ca-1211c54b0e52")
 			(effects
@@ -7483,7 +7483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -107.885 -16.845 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6d949b57-688a-419f-9866-11a020cde9da")
@@ -7494,7 +7494,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at -107.885 -16.845 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b432f23d-363c-4028-a227-103c0201bdf6")
@@ -7508,7 +7508,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c210b4b7-912b-46f0-a8dc-c1c228f375e3")
+			(uuid "6f28209e-05b7-4985-b28e-ee9d6f1846a0")
 			(effects
 				(font
 					(size 1 1)
@@ -7521,7 +7521,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5e634d82-60cd-4ccc-9db6-8e5c278e4653")
+			(uuid "e5f7cded-dce0-4e3f-9ab5-e0b051020550")
 			(effects
 				(font
 					(size 1 1)
@@ -9038,14 +9038,14 @@
 		(layer "B.Cu")
 		(uuid "1a6f9ff4-05c3-47c5-bfb7-ae7974bca3d8")
 		(transform
-			(translate 106.934 21.844)
+			(translate 102.65 26.55)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R24"
-			(at 0 1.43 0)
+			(at -4.284 6.136 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "e9ce3b69-00b4-49b6-81b1-f30c5f75cc77")
@@ -9058,7 +9058,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 -1.43 0)
+			(at -4.284 3.276 0)
 			(layer "B.Fab")
 			(uuid "10c1ce6d-803e-4424-a6b8-09d5c07ebce1")
 			(effects
@@ -9070,7 +9070,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -4.284 4.706 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "dad6636c-cdec-417d-ae61-e99a5ab6464e")
@@ -9082,7 +9082,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at -4.284 4.706 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "996cf252-614c-4e3c-a367-91da62ebced0")
@@ -9097,7 +9097,7 @@
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "f78e1859-393b-41ae-b06d-70792ad70321")
+			(uuid "7eeca965-8c1c-40a6-a426-21f11ffb631b")
 			(effects
 				(font
 					(size 1 1)
@@ -9111,7 +9111,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c19891b2-4c17-43f5-b297-9c296ebb877b")
+			(uuid "2a594f8e-4226-4976-86a1-2d2b3cf7a04c")
 			(effects
 				(font
 					(size 1 1)
@@ -9125,7 +9125,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d27421c6-f0d8-4d0d-85c8-92e996f0c0ae")
+			(uuid "e49a6c82-c3c5-4d31-a930-42b9a8a74550")
 			(effects
 				(font
 					(size 1 1)
@@ -9139,7 +9139,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7441c813-4d47-40ce-b8f6-889396b76990")
+			(uuid "ebf57989-03a7-4ab3-8651-57438b46fc76")
 			(effects
 				(font
 					(size 1 1)
@@ -9642,14 +9642,14 @@
 		(layer "B.Cu")
 		(uuid "21403979-e4f3-4799-ad4a-1f3fb6922dc6")
 		(transform
-			(translate 135.001 14.605)
+			(translate 108.35 22.225)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Side-actuated tactile switch 2x4x3.5, SHOU HAN TS24CA: base 4.65 mm long, 1.85 mm deep, 2.3 mm high, button on top up to 3.5 mm, pressed at a 1 mm nose on one long side; 2 pegs 0.5 mm at 1.7 mm pitch in 0.7 mm holes. Land pattern as the maker's mounting drawing and the fab's library: pads 1 and 2 are the two terminals (the straight tabs, 3.4 mm apart, on the side away from the nose); the two L pads under the cover's legs carry no number and no net. Drawn 2026-12-06. The nose towards +y.")
 		(tags "tactile switch side actuated SMD TS24CA")
 		(property "Reference" "SW5"
-			(at 0 2.6 0)
+			(at 26.651 -5.02 0)
 			(layer "B.SilkS")
 			(hide yes)
 			(uuid "61f34bc4-c6a3-417c-bc89-bce544822928")
@@ -9662,7 +9662,7 @@
 			)
 		)
 		(property "Value" "RST"
-			(at 0 -2.3 0)
+			(at 26.651 -9.92 0)
 			(layer "B.Fab")
 			(uuid "c80c2983-2111-403e-b09e-e0f04ef11aa5")
 			(effects
@@ -9674,7 +9674,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 26.651 -7.62 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "f266a319-f30c-4e24-a815-31702cbab854")
@@ -9686,7 +9686,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 26.651 -7.62 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "51e04d27-988c-49a5-ab36-edccb2c875e2")
@@ -9702,7 +9702,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "74abc928-bc91-4c18-982e-de917d7040c1")
+			(uuid "6b482a66-f00a-49ca-8fdd-5c987af44b72")
 			(effects
 				(font
 					(size 1 1)
@@ -9716,7 +9716,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8c0c50dd-c984-46bb-acb6-f2a1df264146")
+			(uuid "ece2b3bb-892b-467e-8e48-03e109caf5db")
 			(effects
 				(font
 					(size 1 1)
@@ -9730,7 +9730,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "f0cd7323-d129-49f7-8731-d189ba56d9a4")
+			(uuid "c0348f4c-c1d7-41f6-bba3-6da2869a4bc3")
 			(effects
 				(font
 					(size 1 1)
@@ -24236,8 +24236,8 @@
 		)
 	)
 	(gr_rect
-		(start 92.964 20.828)
-		(end 138.938 40.132)
+		(start 92.49 20.36)
+		(end 139.13 40.37)
 		(stroke
 			(width 0.2)
 			(type solid)
