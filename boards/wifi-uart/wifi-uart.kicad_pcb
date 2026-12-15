@@ -4868,14 +4868,14 @@
 		(layer "F.Cu")
 		(uuid "c22d077d-888c-423c-847f-cea0424461af")
 		(transform
-			(translate 109.405 29.83)
+			(translate 109.35 29.83)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
-			(at -1.11 -0.045 270)
+			(at -1.11 -0.1 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "60a1cece-444d-44b4-afe8-021e447c60d9")
@@ -4887,7 +4887,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0.39 -0.045 270)
+			(at 0.39 -0.1 270)
 			(layer "F.Fab")
 			(uuid "64bed6e2-a284-4498-923a-38c7627c83bf")
 			(effects
@@ -4898,7 +4898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -1.11 -0.045 270)
+			(at -1.11 -0.1 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "258ab1c8-0c17-4c82-829c-9a391688c04c")
@@ -4909,7 +4909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -1.11 -0.045 270)
+			(at -1.11 -0.1 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4650437-230c-48f9-9717-b3416e8fac66")
@@ -4924,7 +4924,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "45d67616-6c5f-4cb8-ad23-26c667963af2")
+			(uuid "bec46aa0-331c-47f5-9a6a-ba18991647c6")
 			(effects
 				(font
 					(size 1 1)
@@ -4936,7 +4936,7 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "d348dfa6-e3a6-4c6b-920b-2b6cd4509b98")
+			(uuid "d48e446e-f1e4-4b14-a2f5-9fad48239d41")
 			(effects
 				(font
 					(size 1 1)
@@ -4949,7 +4949,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "627e7d23-3ded-4387-aa12-4e0928a6e079")
+			(uuid "97e36a29-eed0-435d-bb54-1a7964897337")
 			(effects
 				(font
 					(size 1 1)
@@ -4962,7 +4962,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "df040329-5710-4329-957c-e57d099d08dd")
+			(uuid "abac6f10-eaa9-46a9-96ba-0cea57b63356")
 			(effects
 				(font
 					(size 1 1)
