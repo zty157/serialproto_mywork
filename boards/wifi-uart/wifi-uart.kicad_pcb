@@ -24863,14 +24863,6 @@
 		(net "VBAT")
 		(uuid "900c41ac-76f5-4194-9940-eb1062d38760")
 	)
-	(via
-		(at 105.65 36.3)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "VBAT")
-		(uuid "ce748fb2-be27-477b-95e2-8e899ad4abad")
-	)
 	(segment
 		(start 125.256966 22.824013)
 		(end 124.51 22.077047)
