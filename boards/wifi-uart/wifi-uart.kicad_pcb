@@ -24048,14 +24048,6 @@
 		(uuid "ee83eab5-5c23-47e9-827b-bb82063a94b1")
 	)
 	(via
-		(at 138.25 23.45)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "1093554c-caa4-48e3-aca6-ff6512172753")
-	)
-	(via
 		(at 105.65 36.3)
 		(size 0.45)
 		(drill 0.3)
@@ -24070,14 +24062,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "da56b344-4a4c-4c6c-b0c4-80a729b3cab5")
-	)
-	(via
-		(at 135.32 24)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "f5d8ea62-71e2-41e3-95a3-01a05768e698")
 	)
 	(segment
 		(start 123.324551 29.042779)
@@ -25766,14 +25750,6 @@
 		(layer "F.Cu")
 		(net "/I2C_SDA")
 		(uuid "c9adabc8-5659-49d8-a17e-6f07e95e56c4")
-	)
-	(via
-		(at 133.01 23.16)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/I2C_SDA")
-		(uuid "57101090-d921-4506-b3d6-22979afcbca4")
 	)
 	(via
 		(at 110.347394 29.261357)
