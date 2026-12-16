@@ -26712,28 +26712,12 @@
 		(uuid "19a3bf40-b4aa-4178-8361-464d8cc8b5b8")
 	)
 	(segment
-		(start 112.944 39.408003)
-		(end 113.147815 39.611818)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "3ece44df-41d4-4a7b-a20b-8fce6d5c0217")
-	)
-	(segment
 		(start 116.794742 39.331818)
 		(end 116.794742 37.491818)
 		(width 0.16)
 		(layer "F.Cu")
 		(net "Net-(J2-LEDK)")
 		(uuid "7eb402c5-8d5b-48d9-a939-067cf1f9bd79")
-	)
-	(segment
-		(start 113.147815 39.611818)
-		(end 116.514742 39.611818)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "8fec6a30-ab4e-4e98-845d-0224030f3d76")
 	)
 	(segment
 		(start 116.794742 37.491818)
