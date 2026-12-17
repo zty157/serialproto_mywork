@@ -4868,14 +4868,14 @@
 		(layer "F.Cu")
 		(uuid "c22d077d-888c-423c-847f-cea0424461af")
 		(transform
-			(translate 109.35 29.83)
+			(translate 109.35 31)
 			(rotate -90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
-			(at -1.11 -0.1 270)
+			(at -2.28 -0.1 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "60a1cece-444d-44b4-afe8-021e447c60d9")
@@ -4887,7 +4887,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0.39 -0.1 270)
+			(at -0.78 -0.1 270)
 			(layer "F.Fab")
 			(uuid "64bed6e2-a284-4498-923a-38c7627c83bf")
 			(effects
@@ -4898,7 +4898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -1.11 -0.1 270)
+			(at -2.28 -0.1 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "258ab1c8-0c17-4c82-829c-9a391688c04c")
@@ -4909,7 +4909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -1.11 -0.1 270)
+			(at -2.28 -0.1 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4650437-230c-48f9-9717-b3416e8fac66")
@@ -4924,7 +4924,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f8927e7-61a9-4f61-becd-98e37d244680")
+			(uuid "0d8676b3-50c2-4677-ae1b-cdb75d161986")
 			(effects
 				(font
 					(size 1 1)
@@ -4936,7 +4936,7 @@
 			(at 0 0 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "c1561b70-c7f3-4984-8e87-641b50cd4358")
+			(uuid "7fc7bcf7-452d-4225-9858-3fd7c023cda2")
 			(effects
 				(font
 					(size 1 1)
@@ -4949,7 +4949,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d9390bc-2ff9-4f8a-b2a7-631c2bf21bc3")
+			(uuid "e7a2d78c-5087-4ce4-bf7c-d997baca2fed")
 			(effects
 				(font
 					(size 1 1)
@@ -4962,7 +4962,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0a9ae54-016b-45ea-be67-5e82fadac52e")
+			(uuid "50569ed8-7409-418f-9edf-173324da23f3")
 			(effects
 				(font
 					(size 1 1)
