@@ -6760,14 +6760,14 @@
 		(layer "F.Cu")
 		(uuid "ed6b5b5b-4093-4abd-bd92-a51107a2b135")
 		(transform
-			(translate 116.84 34.8)
+			(translate 116.84 36.068)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q1"
-			(at 0 -3.668 0)
+			(at 0 -2.4 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b7d1bc2f-6d9d-4665-a5c0-3cf9384945c5")
@@ -6779,7 +6779,7 @@
 			)
 		)
 		(property "Value" "AO3400A"
-			(at 0 1.132 0)
+			(at 0 2.4 0)
 			(layer "F.Fab")
 			(uuid "1fb3c31b-5ecc-4f43-a871-2dd477bb32fa")
 			(effects
@@ -6790,7 +6790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 -1.268 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eb23d87a-b218-48e1-b964-7b800cbbceb7")
@@ -6801,7 +6801,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 -1.268 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6c271f1c-2f75-4bfb-8317-b25a31748a76")
@@ -6815,7 +6815,7 @@
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "a8cf14e2-3a72-4c1d-894f-ecdfc567e31c")
+			(uuid "88d963a4-31ec-45fb-b8f0-6212e235a99c")
 			(effects
 				(font
 					(size 1 1)
@@ -6828,7 +6828,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dca76889-871e-48ab-81d4-8a04e857a85b")
+			(uuid "d5b976d2-f1ba-4d88-ab94-5069c2ea49c0")
 			(effects
 				(font
 					(size 1 1)
@@ -6841,7 +6841,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db5f6832-7f44-4b35-bd0f-217c1dff1ce5")
+			(uuid "ba969f6a-cf36-4059-ab15-efb8e51fff4d")
 			(effects
 				(font
 					(size 1 1)
@@ -6854,7 +6854,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c45af1c0-41cf-4724-84fb-b2a647d5664c")
+			(uuid "f99a15c4-1612-4212-b344-78dfe865593a")
 			(effects
 				(font
 					(size 1 1)
@@ -27006,62 +27006,6 @@
 		(layer "F.Cu")
 		(net "Net-(J1-CC1)")
 		(uuid "8e9b32b4-3f78-4d0f-8d5d-fa825df2b068")
-	)
-	(segment
-		(start 115.254742 35.083818)
-		(end 114.594742 35.743818)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "b5e5db8d-e777-442a-9647-b5d9441e9d14")
-	)
-	(segment
-		(start 113.488185 38.863818)
-		(end 112.944 39.408003)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "d5f33e7d-59a5-471a-ad8c-44946b4a4bc1")
-	)
-	(segment
-		(start 114.594742 35.743818)
-		(end 114.594742 37.863818)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "fa352d81-2318-4bd4-acf8-19e088aeaac2")
-	)
-	(segment
-		(start 114.594742 38.863818)
-		(end 113.488185 38.863818)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "fb4e9225-f45b-4fb5-836e-5e4aebfb3674")
-	)
-	(via
-		(at 114.594742 38.863818)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "31649a77-34df-4f4d-bb51-63d9c50ab7ad")
-	)
-	(via
-		(at 114.594742 37.863818)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "97915977-d535-4299-9c01-bbc3df4d877a")
-	)
-	(segment
-		(start 114.594742 37.863818)
-		(end 114.594742 38.863818)
-		(width 0.16)
-		(layer "In1.Cu")
-		(net "Net-(J2-LEDK)")
-		(uuid "008e5dbc-fdb4-4726-8778-58eedb8da7ba")
 	)
 	(segment
 		(start 110.544 39.092099)
