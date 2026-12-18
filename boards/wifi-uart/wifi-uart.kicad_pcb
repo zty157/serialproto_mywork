@@ -26968,22 +26968,6 @@
 		(uuid "8e9b32b4-3f78-4d0f-8d5d-fa825df2b068")
 	)
 	(segment
-		(start 111.344 39.408003)
-		(end 111.5 38.7)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/SPI_MOSI")
-		(uuid "d79391b3-9995-4f95-b556-116b0ad7ce53")
-	)
-	(via
-		(at 111.5 38.7)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/SPI_MOSI")
-		(uuid "e2450673-8f23-4652-8343-5aa3615a41ac")
-	)
-	(segment
 		(start 110.544 39.092099)
 		(end 111.274742 38.361357)
 		(width 0.16)
