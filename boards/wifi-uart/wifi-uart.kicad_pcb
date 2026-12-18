@@ -4868,14 +4868,14 @@
 		(layer "F.Cu")
 		(uuid "c22d077d-888c-423c-847f-cea0424461af")
 		(transform
-			(translate 109.35 31)
-			(rotate -90)
+			(translate 109.35 27)
+			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R22"
-			(at -2.28 -0.1 270)
+			(at 0.1 1.72 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "60a1cece-444d-44b4-afe8-021e447c60d9")
@@ -4887,7 +4887,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at -0.78 -0.1 270)
+			(at 0.1 3.22 0)
 			(layer "F.Fab")
 			(uuid "64bed6e2-a284-4498-923a-38c7627c83bf")
 			(effects
@@ -4898,7 +4898,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at -2.28 -0.1 270)
+			(at 0.1 1.72 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "258ab1c8-0c17-4c82-829c-9a391688c04c")
@@ -4909,7 +4909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at -2.28 -0.1 270)
+			(at 0.1 1.72 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4650437-230c-48f9-9717-b3416e8fac66")
@@ -4920,11 +4920,11 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "00009baa-ca68-4799-be9f-0cc7a02858bb")
+			(uuid "1373f7a2-ec01-4bda-8607-4f05d1dddfd5")
 			(effects
 				(font
 					(size 1 1)
@@ -4933,10 +4933,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "efbcada0-5743-4f09-ba36-8d94918badf6")
+			(uuid "13167446-dd67-41c6-bcf4-edf56598e58d")
 			(effects
 				(font
 					(size 1 1)
@@ -4945,11 +4945,11 @@
 			)
 		)
 		(property "LCSC Part" "C25804"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ac8e510c-50e6-4b6c-8869-dcd4d216d8c5")
+			(uuid "9d6397b8-3fc2-4429-9c16-77b791c5fb0b")
 			(effects
 				(font
 					(size 1 1)
@@ -4958,11 +4958,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 0 0 270)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "10348162-ef3c-4263-af0c-f9f93570973b")
+			(uuid "3e9739ca-4669-435d-9a2a-44edd343d778")
 			(effects
 				(font
 					(size 1 1)
@@ -5024,7 +5024,7 @@
 			(uuid "7a312263-c1a7-4f94-876b-d09b4bc88ff7")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "42f23d87-8b70-4673-bd7e-72cd7319c6c7")
 			(effects
@@ -5035,7 +5035,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0 270)
+			(at -0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5044,7 +5044,7 @@
 			(uuid "68626d8d-2cca-49ad-948f-d64eb1609ac2")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0 270)
+			(at 0.825 0)
 			(size 0.8 0.95)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
