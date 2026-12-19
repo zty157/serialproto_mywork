@@ -27119,14 +27119,6 @@
 		(net "/SPI_SCLK")
 		(uuid "9ddcf6ef-7b1c-4330-8314-443ee7e78751")
 	)
-	(segment
-		(start 111.273911 37.840512)
-		(end 114.590079 37.840512)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/SPI_SCLK")
-		(uuid "df5de80e-76a9-4eb0-bbf8-bfa980793b92")
-	)
 	(via
 		(at 137.026032 30.120057)
 		(size 0.45)
@@ -27134,14 +27126,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "/SPI_SCLK")
 		(uuid "03df7a37-b620-4402-88d3-8fa17fa593d0")
-	)
-	(via
-		(at 114.590079 37.840512)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/SPI_SCLK")
-		(uuid "16e3d144-aab8-4849-a41f-5ad4e3b0ab8e")
 	)
 	(via
 		(at 130.652771 35.638368)
@@ -27800,14 +27784,6 @@
 		(uuid "6dacfc41-d135-476d-a0cd-c543640e63ee")
 	)
 	(segment
-		(start 118.59874 29.550731)
-		(end 118.59874 32.859414)
-		(width 0.16)
-		(layer "B.Cu")
-		(net "/KEY_DN")
-		(uuid "722f3c10-48e4-4066-aae2-b825083a9b74")
-	)
-	(segment
 		(start 107.80473 33.543867)
 		(end 103.235419 33.543867)
 		(width 0.16)
@@ -27968,14 +27944,6 @@
 		(uuid "61c0a8c1-d19a-4a94-84f2-a5bd34b616aa")
 	)
 	(segment
-		(start 118.17918 39.609013)
-		(end 113.45918 39.609013)
-		(width 0.16)
-		(layer "F.Cu")
-		(net "/KEY_BOOT")
-		(uuid "62a93c16-95d9-46a9-b34f-e5252200a375")
-	)
-	(segment
 		(start 120.75918 35.789013)
 		(end 119.77918 35.789013)
 		(width 0.16)
@@ -28038,14 +28006,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "/KEY_BOOT")
 		(uuid "b5fe9fb0-247a-4f03-9818-6a4380b0cc89")
-	)
-	(via
-		(at 113.45918 39.609013)
-		(size 0.45)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/KEY_BOOT")
-		(uuid "ba2449da-fed0-47b3-b7cd-49c31f484ec8")
 	)
 	(segment
 		(start 104.345987 37.689013)
@@ -28326,14 +28286,6 @@
 		(layer "B.Cu")
 		(net "/KEY_OK")
 		(uuid "c5a8dfbc-ff2f-495a-ad53-9b775dd17b3f")
-	)
-	(segment
-		(start 118.45918 37.43418)
-		(end 116.89918 35.87418)
-		(width 0.16)
-		(layer "B.Cu")
-		(net "/KEY_OK")
-		(uuid "c7efc914-9c9e-4d2c-84fa-8979ada28d02")
 	)
 	(segment
 		(start 101.695 25.02)
