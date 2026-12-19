@@ -1,4 +1,4 @@
-(version 2)
+(version 1)
 
 (rule "TS24CA edge mounting"
 	(condition "A.Type == 'Pad' && A.NetName == '' && (A.memberOfFootprint('SW1') || A.memberOfFootprint('SW2') || A.memberOfFootprint('SW3') || A.memberOfFootprint('SW4') || A.memberOfFootprint('SW5'))")

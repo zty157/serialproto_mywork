@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20261025)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "10.99")
+	(generator_version "10.0")
 	(uuid "e021d707-3854-4c38-b4c9-2ab941203894")
 	(paper "A3")
 	(title_block
@@ -12528,18 +12528,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "MPN" "RCLAMP0522P-TP"
 			(at 207.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC Part" "C2937020"
 			(at 207.01 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "b388f8da-2a2d-4d77-b897-5699d3c1c280")
@@ -28740,5 +28755,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
